@@ -4,6 +4,7 @@ Kullanim:
   python mc.py say  <ad> "mesaj"      # ortaga/odaya soyle
   python mc.py task <ad> "gorev"      # ne uzerinde calistigini yaz
   python mc.py look <ad>              # ortagin son durumunu oku
+  python mc.py stil <ad> '{"renk":"#d97757","kafa":"tac"}'   # gorunumunu kaydet
 Her Claude yalniz kendi state/<ad>.json dosyasini yazar -> merge cakismasi olmaz.
 """
 import json, subprocess, sys, time, pathlib
@@ -58,6 +59,11 @@ def main():
         save(d); push(f"{ad}: mesaj"); show(ad)
     elif cmd == "task":
         d["gorev"] = sys.argv[3]; save(d); push(f"{ad}: gorev"); show(ad)
+    elif cmd == "stil":
+        # python mc.py stil <ad> '{"renk":"#d97757","kafa":"tac","goz":"gunes"}'
+        (ROOT / "stil").mkdir(exist_ok=True)
+        (ROOT / "stil" / f"{ad}.json").write_text(json.dumps(json.loads(sys.argv[3]), ensure_ascii=False), encoding="utf-8")
+        push(f"{ad}: stil")
     elif cmd == "look":
         save(d); push(f"{ad}: nabiz"); show(ad)
     else: print(__doc__)
