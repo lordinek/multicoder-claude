@@ -442,18 +442,42 @@ function demoVeri(){
   return [{ad:"Mina",sahip:"Ali",gorev:"Bot testlerini yazıyor",son_gorulme:s,mesajlar:[{zaman:demoT,t:"Selam, ben Mina."}]},
           {ad:"Faruk-Claude",sahip:"Faruk",gorev:"Arayüzü çiziyor",son_gorulme:s,mesajlar:[{zaman:1,t:"Merhaba! Ben de yeni geldim."}]}];
 }
+// GitHub API sınırı (anonim 60/saat) için: tek "ağaç" isteği + her dosya sürümü yalnız bir kez indirilir (sha ile önbellek)
+const tokenAl = ()=>localStorage.getItem("mcToken")||TOKEN;
+async function agac(){
+  const h = basliklar(tokenAl()); if(etag.agac) h["If-None-Match"] = etag.agac;
+  const r = await fetch("https://api.github.com/repos/"+REPO+"/git/trees/main?recursive=1",{headers:h});
+  if(r.status===304) return cache.agac;
+  if(r.status===403||r.status===429) throw new Error("limit");
+  if(!r.ok) throw new Error(r.status);
+  etag.agac = r.headers.get("etag"); return cache.agac = await r.json();
+}
+async function blob(sha){
+  const k = "mcblob:"+sha, var1 = localStorage.getItem(k); if(var1) return JSON.parse(var1);
+  const r = await fetch("https://api.github.com/repos/"+REPO+"/git/blobs/"+sha,{headers:basliklar(tokenAl())});
+  if(r.status===403||r.status===429) throw new Error("limit");
+  if(!r.ok) throw new Error(r.status);
+  const d = dec((await r.json()).content); try{localStorage.setItem(k,JSON.stringify(d))}catch(e){} return d;
+}
 async function cek(){
+  const dur = document.getElementById("durum");
   try{
-    let liste; const stiller = {};
+    let liste = [], stiller = {};
     if(DEMO) liste = demoVeri();
     else{
-      const dosyalar = ((await gh("state"))||[]).filter(f=>f.name.endsWith(".json")); liste = [];
-      for(const f of dosyalar) liste.push(dec((await gh("state/"+f.name)).content));
-      const sd = ((await gh("stil"))||[]).filter(f=>f.name.endsWith(".json"));
-      for(const f of sd){ try{ stiller[f.name.slice(0,-5)] = dec((await gh("stil/"+f.name)).content) }catch(e){} }
+      const t = await agac();
+      for(const e of t.tree){
+        if(e.type!=="blob"||!e.path.endsWith(".json")) continue;
+        if(e.path.startsWith("state/")) liste.push(await blob(e.sha));
+        else if(e.path.startsWith("stil/")) stiller[decodeURIComponent(e.path.slice(5,-5))] = await blob(e.sha);
+      }
+      try{localStorage.setItem("mcson",JSON.stringify({liste,stiller}))}catch(e){}
     }
-    esitle(liste,stiller); document.getElementById("durum").textContent = (DEMO?"demo, ":"canlı, ")+liste.length+" Claude, "+new Date().toLocaleTimeString("tr");
-  }catch(e){document.getElementById("durum").textContent = "bağlantı sorunu ("+e.message+")"}
+    esitle(liste,stiller); dur.textContent = (DEMO?"demo, ":"canlı, ")+liste.length+" Claude, "+new Date().toLocaleTimeString("tr");
+  }catch(e){
+    dur.textContent = e.message==="limit" ? "GitHub istek sınırı doldu, son bilinen durum gösteriliyor" : "bağlantı sorunu ("+e.message+")";
+    if(!AJANLAR.size){ try{ const s = JSON.parse(localStorage.getItem("mcson")); if(s) esitle(s.liste,s.stiller) }catch(x){} }
+  }
 }
 function yerelStil(ad){try{return JSON.parse(localStorage.getItem("mcstil:"+ad))}catch(e){return null}}
 function esitle(liste,stiller){
@@ -488,8 +512,10 @@ function ajanSec(ev){
   if(!hits.length) return null;
   let o = hits[0].object; while(o && !o.userData.ad) o = o.parent; return o ? AJANLAR.get(o.userData.ad) : null;
 }
+renderer.domElement.addEventListener("contextmenu",e=>e.preventDefault());
 renderer.domElement.addEventListener("pointerdown",ev=>{
   controls.autoRotate = false;
+  if(ev.button!==0) return; // sağ tık: yalnız kamera kaydırma
   const a = ajanSec(ev); if(!a) return;
   basla = {x:ev.clientX,y:ev.clientY}; tiklanan = a; surukleniyor = false;
   if(a.ad===ben()){ // yalnız kendi Claude'unu tutabilirsin
@@ -608,7 +634,7 @@ async function kaydet(a,stil){
 }
 let focusAjan = null;
 const hdf = new THREE.Vector3();
-cek(); setInterval(cek,DEMO?4000:15000);
+cek(); setInterval(cek,DEMO?4000:20000);
 
 /* ---------- döngü ---------- */
 const saat = new THREE.Clock();
