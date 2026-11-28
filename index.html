@@ -3,7 +3,12 @@
 <title>Claude Ofisi</title>
 <style>
 html,body{margin:0;height:100%;background:#1b1714;overflow:hidden;font:15px system-ui,sans-serif;color:#f3ece3}
-canvas{display:block;touch-action:none}
+canvas{display:block;touch-action:none;cursor:none}
+#el{position:fixed;left:0;top:0;pointer-events:none;z-index:60;display:none;will-change:transform}
+#el svg{display:block;filter:drop-shadow(0 3px 3px rgba(0,0,0,.45))}
+#el.sik svg{animation:sik .45s ease-in-out infinite}
+@keyframes sik{50%{transform:scale(.84) rotate(-4deg)}}
+.renkpick{width:34px;height:30px;padding:0;border:none;background:none;cursor:pointer}
 #hud{position:fixed;left:14px;top:12px;pointer-events:none;max-width:70vw}
 #hud h1{margin:0;font-size:18px;font-weight:600}
 #durum{color:#b8aa9b;font-size:13px;margin-top:2px}
@@ -27,8 +32,8 @@ details{margin-top:10px;font-size:13px;color:#b8aa9b}details input{width:100%;bo
 </head><body>
 <div id="hud"><h1>Claude Ofisi</h1><div id="durum">bağlanıyor</div></div>
 <div id="liste"></div>
-<div id="ipucu">Claude'a tıkla: giydir<br>basılı tut ve sürükle: taşı<br>boşluğu sürükle: odayı döndür</div>
-<div id="giydir"></div>
+<div id="ipucu">Claude'a tıkla: durdur ve giydir<br>kendi Claude'unu tut ve sürükle: taşı<br>boşluğu sürükle: odayı döndür</div>
+<div id="giydir"></div><div id="el"></div>
 <script type="module">
 import * as THREE from "three";
 import {OrbitControls} from "three/addons/controls/OrbitControls.js";
@@ -98,7 +103,7 @@ for(const x of [-3.6,-0.4,2.8]){
   const yuz = new THREE.Mesh(new THREE.PlaneGeometry(0.85,0.5),parlak); yuz.position.set(x,1.4,-3.97); scene.add(yuz);
   box(0.12,0.3,0.12,0x2b2d33,x,0.98,-4.0,scene,false);
   box(0.5,0.03,0.2,0x2b2d33,x,0.84,-3.4,scene,false);
-  cyl(0.27,0.27,0.5,0x3a4a5c,x,0.5,-3.0,24);
+  cyl(0.27,0.27,0.5,0x3a4a5c,x,0.5,-3.0,24); daire(x,-3.0,0.3);
   kutu(x-1.15,x+1.15,-D,-3.15);
   MASALAR.push({x,yuz:parlak,dolu:null});
 }
@@ -286,7 +291,7 @@ function claudeYap(ad,sahip,i){
   }
   const ank = {};
   const grup = (ad2,parent,x,y,z)=>{const q = new THREE.Group(); q.position.set(x,y,z); parent.add(q); ank[ad2] = q};
-  grup("kafa",g,0,0.94,0); grup("goz",g,0,0.7,0.31); grup("boyun",g,0,0.86,0.3); grup("sirt",g,0,0.6,-0.3);
+  grup("kafa",g,0,0.94,0); grup("goz",g,0,0.7,0.31); grup("boyun",g,0,0.45,0.3); grup("sirt",g,0,0.6,-0.3);
   grup("sol",kolS,0,-0.3,0.1); grup("sag",kolR,0,-0.3,0.1);
   const et = etiket(ad,sahip||"",RENK_ET[i%4]); et.position.set(0,1.75,0); g.add(et);
   scene.add(g);
@@ -299,7 +304,7 @@ function temizle(q){
 }
 function stilUygula(a,s){
   s = Object.assign({renk:turuncu},s||{}); a.stil = s;
-  a.govdeM.color.set(s.renk);
+  a.govdeM.color.set(s.renk); a.gozler.forEach(e=>e.material.color.set(s.goz_renk||"#1b1714"));
   for(const slot of SLOTLAR){
     const q = a.ank[slot]; temizle(q); q.userData = {};
     const id = s[slot]; const oge = id && KAT[slot].oge[id]; if(!oge) continue;
@@ -320,7 +325,7 @@ function gitHedef(a,x,z,sonra="bekle",direkt=null){
 function karar(a){
   a.kolR.rotation.set(0,0,0); a.kolS.rotation.set(0,0,0);
   const r = Math.random(), diger = dolu().filter(o=>o!==a&&o.durum!=="tutuldu"&&o.durum!=="dusme"&&o.durum!=="poz");
-  if(a.uyku){gitHedef(a,-4.0,1.8,"uyu",new THREE.Vector3(-5.05,0,1.8)); return}
+  if(a.uyku){const s = KANEPE.find(s=>!s.dolu); if(s){a.kanepe = s; s.dolu = a; gitHedef(a,-4.0,s.z,"uyu",new THREE.Vector3(-5.05,0,s.z))} else {a.durum = "bekle"; a.sure = rastgele(3,6)} return}
   if(r<0.28){const m = MASALAR.find(m=>!m.dolu); if(m){a.masa = m; m.dolu = a; gitHedef(a,m.x,-2.2,"otur",new THREE.Vector3(m.x,0,-3.0)); return}}
   if(r<0.52 && diger.length){a.partner = diger[Math.floor(Math.random()*diger.length)]; a.durum = "ziyaret"; a.yenile = 0; return}
   if(r<0.64){a.durum = "selam"; a.sure = 2.2; return}
@@ -328,7 +333,8 @@ function karar(a){
   if(r<0.82){a.durum = "etrafaBak"; a.sure = 3; return}
   const p = GEZI[Math.floor(Math.random()*GEZI.length)]; gitHedef(a,p[0]+rastgele(-0.4,0.4),p[1]+rastgele(-0.4,0.4),"bekle");
 }
-function masadanKalk(a){ if(a.masa){a.masa.dolu = null; a.masa.yuz.color.set(0xd97757); a.masa = null} a.cikarma = true }
+const KANEPE = [{z:1.3,dolu:null},{z:2.3,dolu:null}];
+function masadanKalk(a){ if(a.masa){a.masa.dolu = null; a.masa.yuz.color.set(0xd97757); a.masa = null} if(a.kanepe){a.kanepe.dolu = null; a.kanepe = null} a.cikarma = true }
 function ilerle(a,dt,hedef,hiz,cik=true){
   const g = a.g, dx = hedef.x-g.position.x, dz = hedef.z-g.position.z, m = Math.hypot(dx,dz);
   if(m>1e-4){ yonAyarla(a,dt,Math.atan2(dx,dz),10); const s = Math.min(m,hiz*dt); g.position.x += dx/m*s; g.position.z += dz/m*s }
@@ -346,7 +352,7 @@ function yolTakip(a,dt,hiz){ // true: hala yürüyor
 function guncelle(a,dt,t){
   const g = a.g, tt = t+a.faz;
   let yuruyor = false, oturuyor = false, yEk = 0, ySet = null;
-  a.gozler.forEach(e=>e.scale.y = a.durum==="uyu" ? 0.12 : (Math.sin(tt*0.9)>0.985?0.1:1));
+  a.gozler.forEach(e=>e.scale.y = (a.durum==="uyu"||(a.uyku&&a.durum==="bekle")) ? 0.12 : (Math.sin(tt*0.9)>0.985?0.1:1));
   switch(a.durum){
     case "bekle": a.sure -= dt; yEk = Math.sin(tt*2)*0.02; if(a.cikarma && !engelMi(g.position.x,g.position.z,AR-0.04)) a.cikarma = false;
       if(a.sure<=0){masadanKalk(a); karar(a)} break;
@@ -377,7 +383,7 @@ function guncelle(a,dt,t){
       if(a.sure<=0){a.durum = "bekle"; a.sure = rastgele(1,3); a.kolR.rotation.z = 0; kapatBalon(a); if(p&&p.durum==="dinle"){p.durum = "bekle"; p.sure = rastgele(1,3)}} break }
     case "dinle": { a.sure -= dt; const p = a.partner; if(p){yonAyarla(a,dt,Math.atan2(p.g.position.x-g.position.x,p.g.position.z-g.position.z),9)}
       yEk = Math.max(0,Math.sin(tt*2.5))*0.03; if(a.sure<=0){a.durum = "bekle"; a.sure = 1} break }
-    case "tutuldu": ySet = a.yy+Math.sin(tt*3)*0.05; a.kolS.rotation.z = -2.5+Math.sin(tt*8)*0.3; a.kolR.rotation.z = 2.5-Math.sin(tt*8)*0.3;
+    case "tutuldu": { const k = Math.sin(tt*10)*0.5+0.5; g.scale.set(1+0.05*k,1-0.1*k,1+0.05*k) } ySet = a.yy+Math.sin(tt*3)*0.05; a.kolS.rotation.z = -2.5+Math.sin(tt*8)*0.3; a.kolR.rotation.z = 2.5-Math.sin(tt*8)*0.3;
       a.bacak.forEach((b,i)=>b.rotation.x = Math.sin(tt*7+i)*0.5); yonAyarla(a,dt,g.rotation.y+0.01,1); break;
     case "dusme": a.vy -= 14*dt; a.yy += a.vy*dt; ySet = Math.max(0,a.yy);
       if(a.yy<=0){ if(a.vy<-3){a.yy = 0; a.vy = -a.vy*0.3} else {a.yy = 0; ySet = 0; a.durum = "bekle"; a.sure = 1; a.kolS.rotation.z = a.kolR.rotation.z = 0; a.cikarma = true} } break;
@@ -408,6 +414,12 @@ function ayir(){ // Claude'lar birbirinin içine girmesin
     if(d<0.9){ if(d<1e-3){dx = 1; dz = 0} const s = (0.9-d)/2, n = Math.max(d,1e-3);
       a.g.position.x -= dx/n*s; a.g.position.z -= dz/n*s; b.g.position.x += dx/n*s; b.g.position.z += dz/n*s;
       cikar(a.g.position); cikar(b.g.position) }
+  }
+  // oturan/uyuyan Claude sabit engel: gezenler içinden geçemez
+  const sabit = [...AJANLAR.values()].filter(a=>a.durum==="otur"||a.durum==="uyu");
+  for(const s of sabit)for(const m of l){
+    const dx = m.g.position.x-s.g.position.x, dz = m.g.position.z-s.g.position.z, d = Math.hypot(dx,dz);
+    if(d<0.9 && !(m.durum==="yuru"&&m.direkt)){ const n = Math.max(d,1e-3); m.g.position.x = s.g.position.x+dx/n*0.9; m.g.position.z = s.g.position.z+dz/n*0.9; cikar(m.g.position) }
   }
 }
 
@@ -468,7 +480,7 @@ function esitle(liste,stiller){
 
 /* ---------- tut / sürükle / tıkla ---------- */
 const ray = new THREE.Raycaster(), ptr = new THREE.Vector2(), zemin = new THREE.Plane(new THREE.Vector3(0,1,0),-1.3);
-let tutulan = null, basla = null, surukleniyor = false, duzenlenen = null;
+let tutulan = null, tiklanan = null, basla = null, surukleniyor = false, duzenlenen = null, secili = null;
 function isaretle(ev){const r = renderer.domElement.getBoundingClientRect(); ptr.set((ev.clientX-r.left)/r.width*2-1,-((ev.clientY-r.top)/r.height)*2+1); ray.setFromCamera(ptr,camera)}
 function ajanSec(ev){
   isaretle(ev);
@@ -479,8 +491,10 @@ function ajanSec(ev){
 renderer.domElement.addEventListener("pointerdown",ev=>{
   controls.autoRotate = false;
   const a = ajanSec(ev); if(!a) return;
-  controls.enabled = false; tutulan = a; basla = {x:ev.clientX,y:ev.clientY}; surukleniyor = false;
-  renderer.domElement.setPointerCapture(ev.pointerId);
+  basla = {x:ev.clientX,y:ev.clientY}; tiklanan = a; surukleniyor = false;
+  if(a.ad===ben()){ // yalnız kendi Claude'unu tutabilirsin
+    controls.enabled = false; tutulan = a; renderer.domElement.setPointerCapture(ev.pointerId);
+  }
 },true);
 renderer.domElement.addEventListener("pointermove",ev=>{
   if(!tutulan) return;
@@ -496,28 +510,48 @@ renderer.domElement.addEventListener("pointermove",ev=>{
   }
 });
 function birak(ev){
-  if(!tutulan) return; const a = tutulan; tutulan = null; controls.enabled = true;
-  if(surukleniyor){
+  const a = tutulan, k = tiklanan; tutulan = null; tiklanan = null; controls.enabled = true;
+  if(a && surukleniyor){
     const [i,j] = serbestHucre(...hucre(a.g.position.x,a.g.position.z)); const p = dunya(i,j);
     if(engelMi(a.g.position.x,a.g.position.z)){a.g.position.x = p.x; a.g.position.z = p.z}
-    a.durum = "dusme"; a.vy = 0;
-  }else ac(a);
-  surukleniyor = false;
+    a.durum = "dusme"; a.vy = 0; a.g.scale.set(1,1,1);
+  }else if(k && basla && Math.hypot(ev.clientX-basla.x,ev.clientY-basla.y)<8) ac(k);
+  surukleniyor = false; imlecGuncelle(ev);
 }
 renderer.domElement.addEventListener("pointerup",birak);
 renderer.domElement.addEventListener("pointercancel",birak);
+
+/* ---------- sitenin kendi imleci ---------- */
+const HAND_AC = '<svg width="54" height="54" viewBox="0 0 48 48"><g fill="#fffaf2" stroke="#1b1714" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><rect x="13" y="7" width="5.5" height="20" rx="2.7"/><rect x="19.5" y="3" width="5.5" height="23" rx="2.7"/><rect x="26" y="4" width="5.5" height="23" rx="2.7"/><rect x="32.5" y="9" width="5.5" height="19" rx="2.7"/><rect x="12" y="20" width="27" height="21" rx="9"/><path d="M13 31 L5 25 Q3 21 7 19 Q10 18 14 23 Z"/></g></svg>';
+const HAND_SIK = '<svg width="54" height="54" viewBox="0 0 48 48"><g fill="#fffaf2" stroke="#1b1714" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><rect x="10" y="14" width="29" height="26" rx="12"/><path d="M17 15v11M24 14v12M31 15v11" stroke-width="2.2"/><path d="M10 30 Q4 28 7 22 Q11 20 14 25"/><path d="M18 40 Q24 44 31 40" stroke-width="2"/></g></svg>';
+const IMLEC = {ok:['<svg width="34" height="34" viewBox="0 0 40 40"><path d="M6 4 L6 32 L13 25 L18 37 L23 35 L18 24 L28 24 Z" fill="#d97757" stroke="#1b1714" stroke-width="2.6" stroke-linejoin="round"/></svg>',5,3],
+  tut:[HAND_AC,27,32], sik:[HAND_SIK,27,30]};
+const elc = document.getElementById("el"); let elDurum = "";
+function imlecGuncelle(ev){
+  if(ev.pointerType==="touch" && !(tutulan&&surukleniyor)){elc.style.display = "none"; return}
+  const kanvasta = ev.target===renderer.domElement || tutulan;
+  if(!kanvasta){elc.style.display = "none"; return}
+  let d = "ok";
+  if(tutulan) d = "sik"; else { const a = ajanSec(ev); if(a && a.ad===ben()) d = "tut" }
+  if(d!==elDurum){elDurum = d; elc.innerHTML = IMLEC[d][0]; elc.className = d}
+  elc.style.display = "block";
+  elc.style.transform = "translate("+(ev.clientX-IMLEC[d][1])+"px,"+(ev.clientY-IMLEC[d][2])+"px)";
+}
+addEventListener("pointermove",imlecGuncelle);
+addEventListener("pointerdown",imlecGuncelle,true);
+document.addEventListener("pointerleave",()=>{elc.style.display = "none"});
 
 /* ---------- giydirme paneli ---------- */
 const panel = document.getElementById("giydir");
 const ben = ()=>localStorage.getItem("mcBen");
 function mesaj(t){const m = document.getElementById("mesaj"); if(m) m.textContent = t}
 function kapat(){ panel.style.display = "none"; document.getElementById("liste").style.display = "flex";
-  if(duzenlenen){ if(duzenlenen.durum==="poz"){duzenlenen.durum = "bekle"; duzenlenen.sure = 1} duzenlenen = null } }
+  if(secili){ if(secili.durum==="poz"){secili.durum = "bekle"; secili.sure = 1} secili = null } duzenlenen = null }
 function ac(a){
-  const sahibim = ben()===a.ad;
+  if(secili && secili!==a) kapat();
+  secili = a; const sahibim = ben()===a.ad;
   panel.innerHTML = ""; panel.style.display = "block"; document.getElementById("liste").style.display = "none";
-  if(duzenlenen && duzenlenen!==a) kapat();
-  panel.style.display = "block"; document.getElementById("liste").style.display = "none";
+  if(!["tutuldu","dusme"].includes(a.durum)){a.durum = "poz"; a.yol = []; a.direkt = null; masadanKalk(a)} // tıklanan Claude durur
   const h = document.createElement("h2"); h.textContent = a.ad; const alt = document.createElement("div"); alt.className = "alt";
   alt.textContent = a.sahip+" · "+(a.veri&&a.veri.gorev||"görev yok"); panel.append(h,alt);
   if(!sahibim){
@@ -528,14 +562,19 @@ function ac(a){
     if(ben()){const n = document.createElement("div"); n.className = "alt"; n.style.marginTop = "10px"; n.textContent = "Sen şu an "+ben()+" olarak giriş yaptın. Yalnız kendi Claude'unu giydirebilirsin."; panel.appendChild(n)}
     return;
   }
-  duzenlenen = a; if(!["tutuldu","dusme"].includes(a.durum)){a.durum = "poz"; a.yol = []; a.direkt = null; masadanKalk(a)}
-  focusAjan = a;
+  duzenlenen = a; focusAjan = a;
   const taslak = Object.assign({renk:turuncu},a.stil||{});
   const sat = (baslik,icerik)=>{const r = document.createElement("div"); r.className = "satir"; r.textContent = baslik; panel.append(r,icerik)};
-  const renkSec = document.createElement("div"); renkSec.className = "sec";
-  for(const c of RENKLER){const b = document.createElement("button"); b.className = "renk"+(taslak.renk===c?" on":""); b.style.background = c;
-    b.onclick = ()=>{taslak.renk = c; renkSec.querySelectorAll("button").forEach(x=>x.classList.remove("on")); b.classList.add("on"); stilUygula(a,taslak); a.eglence = 0.5}; renkSec.appendChild(b)}
-  sat("Renk",renkSec);
+  const renkSatir = (baslik,anahtar,liste,varsayilan)=>{
+    const kap = document.createElement("div"); kap.className = "sec"; const butonlar = [];
+    const isaret = ()=>butonlar.forEach(([b,c])=>b.classList.toggle("on",(taslak[anahtar]||varsayilan).toLowerCase()===c.toLowerCase()));
+    const sec = c=>{taslak[anahtar] = c; stilUygula(a,taslak); a.eglence = 0.5; isaret()};
+    for(const c of liste){const b = document.createElement("button"); b.className = "renk"; b.style.background = c; b.onclick = ()=>sec(c); kap.appendChild(b); butonlar.push([b,c])}
+    const p = document.createElement("input"); p.type = "color"; p.className = "renkpick"; p.title = "Kendi rengin"; p.value = taslak[anahtar]||varsayilan; p.oninput = ()=>sec(p.value); kap.appendChild(p);
+    isaret(); sat(baslik,kap);
+  };
+  renkSatir("Vücut rengi","renk",RENKLER,turuncu);
+  renkSatir("Göz rengi","goz_renk",["#1b1714","#3b8bd9","#2fbf71","#e23b57","#f5d04a","#ffffff"],"#1b1714");
   for(const slot of SLOTLAR){
     const kap = document.createElement("div"); kap.className = "sec";
     const yap = (id,ad)=>{const b = document.createElement("button"); b.textContent = ad; if((taslak[slot]||null)===id) b.classList.add("on");
