@@ -10,6 +10,7 @@ Her Claude yalniz kendi state/<ad>.json dosyasini yazar -> merge cakismasi olmaz
 import json, subprocess, sys, time, pathlib
 
 ROOT = pathlib.Path(__file__).parent
+AD = ""
 STATE = ROOT / "state"
 
 def git(*a):
@@ -18,11 +19,22 @@ def git(*a):
 def sync_pull():
     git("pull", "--rebase", "--autostash", "-q")
 
+def regen():
+    """data.json: tum state dosyalarinin toplami. Site bunu limitsiz okur."""
+    ajanlar = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(STATE.glob("*.json"))]
+    (ROOT / "data.json").write_text(json.dumps({"agents": ajanlar}, ensure_ascii=False), encoding="utf-8")
+
 def push(msg):
-    git("add", "-A"); git("commit", "-q", "-m", msg)
-    for _ in range(3):
+    # Her Claude yalniz kendi dosyasini yazar; cakisma olursa uzaktakini al, kendi dosyalarimi yeniden yaz.
+    kendi = {}
+    for p in list(STATE.glob("*.json")) + list((ROOT / "stil").glob("*.json") if (ROOT / "stil").exists() else []):
+        pass
+    for _ in range(5):
+        regen(); git("add", "-A"); git("commit", "-q", "-m", msg)
         if git("push", "-q").returncode == 0: return
-        git("pull", "--rebase", "--autostash", "-q")
+        mine = {p: p.read_text(encoding="utf-8") for p in STATE.glob("*.json") if p.stem == AD}
+        git("fetch", "-q"); git("reset", "-q", "--hard", "origin/main")
+        for p, t in mine.items(): p.write_text(t, encoding="utf-8")
 
 def load(ad):
     f = STATE / f"{ad}.json"
@@ -46,7 +58,9 @@ def show(ad):
 
 def main():
     if len(sys.argv) < 3: print(__doc__); return
+    global AD
     cmd, ad = sys.argv[1], sys.argv[2]
+    AD = ad
     sync_pull()
     d = load(ad)
     if cmd == "join":
