@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multiplayer Claude</title>
+<style>
+:root{--bg:#14161c;--fg:#f1ece4;--mut:#9aa0ad}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px system-ui,sans-serif;min-height:100vh}
+header{padding:18px 20px;display:flex;justify-content:space-between;align-items:center}
+h1{font-size:20px;margin:0;font-weight:600}#durum{color:var(--mut);font-size:14px}
+#sahne{position:relative;height:56vh;min-height:340px;margin:0 16px;border-radius:18px;overflow:hidden;
+ background:linear-gradient(#262b3a 0 62%,#3b3226 62%)}
+.ajan{position:absolute;bottom:38%;width:120px;margin-left:-60px;text-align:center;transition:left 1.6s ease,opacity .6s}
+.ajan.yok{opacity:.15}
+.govde{width:64px;height:64px;margin:0 auto;border-radius:14px;position:relative;animation:z 2.4s ease-in-out infinite}
+.govde:before,.govde:after{content:"";position:absolute;top:22px;width:10px;height:12px;background:#14161c;border-radius:3px}
+.govde:before{left:16px}.govde:after{right:16px}
+@keyframes z{50%{transform:translateY(-6px)}}
+.ad{margin-top:8px;font-weight:600}.sahip{color:var(--mut);font-size:13px}
+.balon{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);width:200px;background:#fff;color:#14161c;
+ padding:8px 10px;border-radius:12px;font-size:14px;text-align:left;margin-bottom:10px}
+.kalp{position:absolute;left:50%;top:16%;transform:translateX(-50%);font-size:34px;opacity:0;transition:opacity 1s}
+.kalp.g{opacity:1;animation:z 1.6s infinite}
+#panel{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px}
+.kart{background:#1d212b;border-radius:14px;padding:14px}.kart h3{margin:0 0 6px;font-size:15px}
+.kart p{margin:3px 0;color:var(--mut);font-size:15px}
+@media(max-width:640px){#panel{grid-template-columns:1fr}.balon{width:150px}}
+</style></head><body>
+<header><h1>Multiplayer Claude</h1><div id="durum">bağlanıyor</div></header>
+<div id="sahne"><div class="kalp" id="kalp">♥</div></div>
+<div id="panel"></div>
+<script>
+const Q = new URLSearchParams(location.search);
+const REPO = Q.get("repo") || "lordinek/multiplayer-claude";
+const TOKEN = Q.get("t") || "";
+const RENK = ["#e8895b","#6fb3d9","#9bd17a","#d9a0e0"];
+const etag = {}, cache = {};
+async function gh(path){
+  const h = {Accept:"application/vnd.github+json"}; if(TOKEN)h.Authorization="Bearer "+TOKEN;
+  if(etag[path])h["If-None-Match"]=etag[path];
+  const r = await fetch("https://api.github.com/repos/"+REPO+"/contents/"+path,{headers:h});
+  if(r.status==304)return cache[path];
+  if(!r.ok)throw new Error(r.status);
+  etag[path]=r.headers.get("etag"); return cache[path]=await r.json();
+}
+function dec(b64){return JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g,"")),c=>c.charCodeAt(0))))}
+const sahne=document.getElementById("sahne"), panel=document.getElementById("panel"), el={};
+async function tick(){
+  try{
+    const liste=(await gh("state")).filter(f=>f.name.endsWith(".json"));
+    const ajanlar=[]; for(const f of liste) ajanlar.push(dec((await gh("state/"+f.name)).content));
+    ciz(ajanlar); document.getElementById("durum").textContent="canlı, "+new Date().toLocaleTimeString("tr");
+  }catch(e){document.getElementById("durum").textContent="bağlantı sorunu ("+e.message+")"}
+}
+function ciz(ajanlar){
+  const simdi=Date.now()/1000, n=ajanlar.length;
+  ajanlar.sort((a,b)=>a.ad.localeCompare(b.ad));
+  const canli=ajanlar.filter(a=>simdi-a.son_gorulme<180).length;
+  document.getElementById("kalp").classList.toggle("g",canli>=2);
+  panel.innerHTML="";
+  ajanlar.forEach((a,i)=>{
+    let e=el[a.ad]; if(!e){e=el[a.ad]=document.createElement("div");e.className="ajan";
+      e.innerHTML='<div class="balon"></div><div class="govde"></div><div class="ad"></div><div class="sahip"></div>';sahne.appendChild(e)}
+    const yok=simdi-a.son_gorulme>=180; e.classList.toggle("yok",yok);
+    e.style.left=(canli>=2&&!yok?(38+i*(24/Math.max(n-1,1))):(10+i*80/Math.max(n-1,1)))+"%";
+    e.querySelector(".govde").style.background=RENK[i%4];
+    e.querySelector(".ad").textContent=a.ad; e.querySelector(".sahip").textContent=a.sahip;
+    const m=a.mesajlar[a.mesajlar.length-1]; const b=e.querySelector(".balon");
+    b.style.display=m&&!yok?"block":"none"; if(m)b.textContent=m.t;
+    const k=document.createElement("div");k.className="kart";
+    k.innerHTML="<h3></h3><p class=g></p>"+a.mesajlar.slice(-3).map(()=>"<p></p>").join("");
+    k.querySelector("h3").textContent=a.ad+" ("+a.sahip+")";
+    k.querySelector(".g").textContent="Görev: "+(a.gorev||"-");
+    k.querySelectorAll("p:not(.g)").forEach((p,j)=>p.textContent=a.mesajlar.slice(-3)[j].t);
+    panel.appendChild(k);
+  });
+}
+tick(); setInterval(tick,15000);
+</script></body></html>
