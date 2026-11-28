@@ -4,6 +4,7 @@
 <style>
 html,body{margin:0;height:100%;background:#1b1714;overflow:hidden;font:15px system-ui,sans-serif;color:#f3ece3}
 canvas{display:block;touch-action:none;cursor:none}
+#toast{position:fixed;left:50%;top:16px;transform:translateX(-50%);background:#2b241f;border:1px solid #4a3e35;border-radius:10px;padding:9px 14px;font-size:14px;display:none;z-index:70;max-width:88vw}
 #el{position:fixed;left:0;top:0;pointer-events:none;z-index:60;display:none;will-change:transform}
 #el svg{display:block;filter:drop-shadow(0 3px 3px rgba(0,0,0,.45))}
 #el.sik svg{animation:sik .45s ease-in-out infinite}
@@ -33,7 +34,7 @@ details{margin-top:10px;font-size:13px;color:#b8aa9b}details input{width:100%;bo
 <div id="hud"><h1>Claude Ofisi</h1><div id="durum">bağlanıyor</div></div>
 <div id="liste"></div>
 <div id="ipucu">Claude'a tıkla: durdur ve giydir<br>kendi Claude'unu tut ve sürükle: taşı<br>boşluğu sürükle: odayı döndür</div>
-<div id="giydir"></div><div id="el"></div>
+<div id="giydir"></div><div id="el"></div><div id="toast"></div>
 <script type="module">
 import * as THREE from "three";
 import {OrbitControls} from "three/addons/controls/OrbitControls.js";
@@ -286,8 +287,8 @@ function claudeYap(ad,sahip,i){
   const gozler = []; for(const x of [-0.2,0.2]) gozler.push(box(0.1,0.16,0.04,0x1b1714,x,0.7,0.3,g,false));
   const kol = x=>{const p = new THREE.Group(); p.position.set(x,0.8,0); box(0.2,0.3,0.2,govdeM,0,-0.15,0,p); g.add(p); return p};
   const kolS = kol(-0.58), kolR = kol(0.58);
-  const bacak = []; for(const [x,z] of [[-0.32,0.15],[-0.12,0.15],[0.12,-0.15],[0.32,-0.15]]){
-    const p = new THREE.Group(); p.position.set(x,0.26,z); box(0.14,0.26,0.14,govdeM,0,-0.13,0,p); g.add(p); bacak.push(p);
+  const bacak = []; for(const [x,z] of [[-0.22,0],[0.22,0]]){
+    const p = new THREE.Group(); p.position.set(x,0.26,z); box(0.22,0.26,0.22,govdeM,0,-0.13,0,p); g.add(p); bacak.push(p);
   }
   const ank = {};
   const grup = (ad2,parent,x,y,z)=>{const q = new THREE.Group(); q.position.set(x,y,z); parent.add(q); ank[ad2] = q};
@@ -387,13 +388,17 @@ function guncelle(a,dt,t){
       a.bacak.forEach((b,i)=>b.rotation.x = Math.sin(tt*7+i)*0.5); yonAyarla(a,dt,g.rotation.y+0.01,1); break;
     case "dusme": a.vy -= 14*dt; a.yy += a.vy*dt; ySet = Math.max(0,a.yy);
       if(a.yy<=0){ if(a.vy<-3){a.yy = 0; a.vy = -a.vy*0.3} else {a.yy = 0; ySet = 0; a.durum = "bekle"; a.sure = 1; a.kolS.rotation.z = a.kolR.rotation.z = 0; a.cikarma = true} } break;
-    case "poz": { const c = camera.position; cikar(g.position); yonAyarla(a,dt,Math.atan2(c.x-g.position.x,c.z-g.position.z),6);
-      yEk = Math.sin(tt*2)*0.02+Math.max(0,a.eglence)*Math.abs(Math.sin(a.eglence*9))*0.3; if(a.eglence>0) a.eglence -= dt; break }
+    case "poz": { const c = camera.position; cikar(g.position); const yuzu = Math.atan2(c.x-g.position.x,c.z-g.position.z);
+      if(a.eglence>0){ // yeni eşyayı beğenip inceliyor: sağa sola dönüp bakıyor, eli çenesinde
+        const k = 1-a.eglence/1.8; yonAyarla(a,dt,yuzu+Math.sin(k*Math.PI*2)*0.8,7);
+        a.kolR.rotation.x = -1.45; a.kolR.rotation.z = 0.35; g.rotation.x = 0.1; yEk = Math.abs(Math.sin(k*Math.PI*3))*0.08; a.eglence -= dt;
+        if(a.eglence<=0){a.kolR.rotation.set(0,0,0); g.rotation.x = 0}
+      } else { yonAyarla(a,dt,yuzu,6); yEk = Math.sin(tt*2)*0.02 } break }
   }
   const sallan = a.durum==="tutuldu";
-  a.bacak.forEach((b,i)=>{ if(sallan) return; b.rotation.x = yuruyor ? Math.sin(tt*11+i*Math.PI/2)*0.7 : (oturuyor?-1.2:0) });
+  a.bacak.forEach((b,i)=>{ if(sallan) return; b.rotation.x = yuruyor ? Math.sin(tt*11+i*Math.PI)*0.7 : (oturuyor?-1.2:0) });
   if(yuruyor){ yEk = Math.abs(Math.sin(tt*11))*0.07; a.kolS.rotation.x = Math.sin(tt*11)*0.5; a.kolR.rotation.x = -Math.sin(tt*11)*0.5 }
-  else if(!["otur","selam","sohbet","ziplama","tutuldu"].includes(a.durum)){ for(const k of [a.kolS,a.kolR]){k.rotation.x *= 0.9; k.rotation.z *= 0.9} }
+  else if(!["otur","selam","sohbet","ziplama","tutuldu","poz"].includes(a.durum)){ for(const k of [a.kolS,a.kolR]){k.rotation.x *= 0.9; k.rotation.z *= 0.9} }
   g.position.y = ySet!==null ? ySet : yEk;
   if(a.balon){ a.balon.position.set(0,2.05,0); if(performance.now()>a.balonBitis && a.durum!=="sohbet") kapatBalon(a) }
   // eşya animasyonları
@@ -404,6 +409,7 @@ function guncelle(a,dt,t){
     if(u.sal) u.sal.position.x = Math.sin(tt*1.5)*0.05;
   }
 }
+function begen(a){ a.eglence = 1.8; if(Math.random()<0.5){ konus(a,["Bu bana yakıştı!","Hmm, fena değil.","Evet, bu tam ben.","Bir de bunu deneyelim."][Math.floor(Math.random()*4)]); a.balonBitis = performance.now()+2500 } }
 function konus(a,metin){ kapatBalon(a); a.balon = balonYap(metin); a.g.add(a.balon); a.balonBitis = performance.now()+7000 }
 function kapatBalon(a){ if(a.balon){a.g.remove(a.balon); a.balon.material.map.dispose(); a.balon.material.dispose(); a.balon = null} }
 const SOHBETLER = ["Şu hatayı sen bakar mısın?","Ben testleri yazıyorum.","Bu işi ikiye bölelim.","Kahve molası?","Dosyaya dokunmadım, merak etme.","Gönderdiğin değişikliği okudum.","Burası çok sakin, sevdim."];
@@ -573,9 +579,22 @@ document.addEventListener("pointerleave",()=>{elc.style.display = "none"});
 /* ---------- giydirme paneli ---------- */
 const panel = document.getElementById("giydir");
 const ben = ()=>localStorage.getItem("mcBen");
-function mesaj(t){const m = document.getElementById("mesaj"); if(m) m.textContent = t}
+let toastZ = 0;
+function mesaj(t){const m = document.getElementById("mesaj"); if(m) m.textContent = t;
+  const T = document.getElementById("toast"); T.textContent = t; T.style.display = "block"; clearTimeout(toastZ); toastZ = setTimeout(()=>{T.style.display = "none"},4000)}
 function kapat(){ panel.style.display = "none"; document.getElementById("liste").style.display = "flex";
-  if(secili){ if(secili.durum==="poz"){secili.durum = "bekle"; secili.sure = 1} secili = null } duzenlenen = null }
+  if(secili){ if(secili.durum==="poz"){secili.durum = "bekle"; secili.sure = 1; secili.g.rotation.x = 0; secili.kolR.rotation.set(0,0,0)} secili = null } duzenlenen = null;
+  if(kamOnce){ kamTween = {t:0,pos0:camera.position.clone(),tgt0:controls.target.clone(),pos1:kamOnce.pos,tgt1:kamOnce.tgt}; kamOnce = null } }
+// kamera: giydirirken Claude'u boydan boya görecek şekilde yaklaş, kapatınca geri dön
+let kamTween = null, kamOnce = null;
+function kameraOdak(a){
+  if(!kamOnce) kamOnce = {pos:camera.position.clone(),tgt:controls.target.clone()};
+  const p = a.g.position, dir = camera.position.clone().sub(p); dir.y = 0; if(dir.length()<0.1) dir.set(0,0,1); dir.normalize();
+  const sag = new THREE.Vector3(dir.z,0,-dir.x), dar = innerWidth<700;
+  const tgt1 = new THREE.Vector3(p.x,dar?0.35:0.8,p.z).addScaledVector(sag,dar?0:0.95);
+  const pos1 = new THREE.Vector3(p.x,0,p.z).addScaledVector(dir,dar?4.6:3.9); pos1.y = 1.5;
+  kamTween = {t:0,pos0:camera.position.clone(),tgt0:controls.target.clone(),pos1,tgt1};
+}
 function ac(a){
   if(secili && secili!==a) kapat();
   secili = a; const sahibim = ben()===a.ad;
@@ -591,13 +610,13 @@ function ac(a){
     if(ben()){const n = document.createElement("div"); n.className = "alt"; n.style.marginTop = "10px"; n.textContent = "Sen şu an "+ben()+" olarak giriş yaptın. Yalnız kendi Claude'unu giydirebilirsin."; panel.appendChild(n)}
     return;
   }
-  duzenlenen = a; focusAjan = a;
+  duzenlenen = a; kameraOdak(a);
   const taslak = Object.assign({renk:turuncu},a.stil||{});
   const sat = (baslik,icerik)=>{const r = document.createElement("div"); r.className = "satir"; r.textContent = baslik; panel.append(r,icerik)};
   const renkSatir = (baslik,anahtar,liste,varsayilan)=>{
     const kap = document.createElement("div"); kap.className = "sec"; const butonlar = [];
     const isaret = ()=>butonlar.forEach(([b,c])=>b.classList.toggle("on",(taslak[anahtar]||varsayilan).toLowerCase()===c.toLowerCase()));
-    const sec = c=>{taslak[anahtar] = c; stilUygula(a,taslak); a.eglence = 0.5; isaret()};
+    const sec = c=>{taslak[anahtar] = c; stilUygula(a,taslak); begen(a); isaret()};
     for(const c of liste){const b = document.createElement("button"); b.className = "renk"; b.style.background = c; b.onclick = ()=>sec(c); kap.appendChild(b); butonlar.push([b,c])}
     const p = document.createElement("input"); p.type = "color"; p.className = "renkpick"; p.title = "Kendi rengin"; p.value = taslak[anahtar]||varsayilan; p.oninput = ()=>sec(p.value); kap.appendChild(p);
     isaret(); sat(baslik,kap);
@@ -607,14 +626,16 @@ function ac(a){
   for(const slot of SLOTLAR){
     const kap = document.createElement("div"); kap.className = "sec";
     const yap = (id,ad)=>{const b = document.createElement("button"); b.textContent = ad; if((taslak[slot]||null)===id) b.classList.add("on");
-      b.onclick = ()=>{taslak[slot] = id; kap.querySelectorAll("button").forEach(x=>x.classList.remove("on")); b.classList.add("on"); stilUygula(a,taslak); a.eglence = 0.5}; kap.appendChild(b)};
+      b.onclick = ()=>{taslak[slot] = id; kap.querySelectorAll("button").forEach(x=>x.classList.remove("on")); b.classList.add("on"); stilUygula(a,taslak); begen(a)}; kap.appendChild(b)};
     yap(null,"Yok"); for(const [id,[ad]] of Object.entries(KAT[slot].oge)) yap(id,ad);
     sat(KAT[slot].ad,kap);
   }
-  const k = document.createElement("button"); k.className = "btn ana"; k.textContent = "Kaydet";
-  const c = document.createElement("button"); c.className = "btn"; c.textContent = "Kapat"; c.onclick = ()=>{stilUygula(a,a.kayitli||a.stil); kapat()};
+  const k = document.createElement("button"); k.className = "btn"; k.textContent = "Kaydet";
+  const ke = document.createElement("button"); ke.className = "btn ana"; ke.textContent = "Kaydet ve çık";
+  const c = document.createElement("button"); c.className = "btn"; c.textContent = "Vazgeç"; c.onclick = ()=>{stilUygula(a,a.kayitli||a.stil); kapat()};
   k.onclick = ()=>{kaydet(a,taslak)};
-  const w = document.createElement("div"); w.className = "alt2"; w.append(k,c); panel.appendChild(w);
+  ke.onclick = ()=>{ke.disabled = true; kaydet(a,taslak).then(()=>kapat())};
+  const w = document.createElement("div"); w.className = "alt2"; w.append(ke,k,c); panel.appendChild(w);
   const ms = document.createElement("div"); ms.id = "mesaj"; panel.appendChild(ms);
   const det = document.createElement("details"); const sm = document.createElement("summary"); sm.textContent = "Herkes görsün diye token";
   const aciklama = document.createElement("div"); aciklama.textContent = "GitHub token (yalnız bu repoda Contents: yazma izni). Tarayıcında saklanır, kimseye gönderilmez.";
@@ -645,11 +666,10 @@ function dongu(){
   const dt = Math.min(saat.getDelta(),0.05), t = saat.elapsedTime;
   for(const a of AJANLAR.values()) guncelle(a,dt,t);
   ayir();
-  if(focusAjan){
-    if(duzenlenen===focusAjan){
-      hdf.set(focusAjan.g.position.x,1.0,focusAjan.g.position.z); controls.target.lerp(hdf,0.08);
-      const d = camera.position.clone().sub(controls.target); if(d.length()>6) camera.position.lerp(controls.target.clone().add(d.normalize().multiplyScalar(4.5)),0.05);
-    } else focusAjan = null;
+  if(kamTween){
+    kamTween.t = Math.min(1,kamTween.t+dt/1.1); const e = 1-Math.pow(1-kamTween.t,3);
+    camera.position.lerpVectors(kamTween.pos0,kamTween.pos1,e); controls.target.lerpVectors(kamTween.tgt0,kamTween.tgt1,e);
+    if(kamTween.t>=1) kamTween = null;
   }
   controls.update(); renderer.render(scene,camera); requestAnimationFrame(dongu);
 }
