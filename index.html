@@ -465,12 +465,15 @@ async function cek(){
     let liste = [], stiller = {};
     if(DEMO) liste = demoVeri();
     else{
-      const t = await agac();
-      for(const e of t.tree){
-        if(e.type!=="blob"||!e.path.endsWith(".json")) continue;
-        if(e.path.startsWith("state/")) liste.push(await blob(e.sha));
-        else if(e.path.startsWith("stil/")) stiller[decodeURIComponent(e.path.slice(5,-5))] = await blob(e.sha);
-      }
+      // GitHub API yerine raw dosyalar: istek sınırı yok. Önbelleği aşmak için zaman damgası.
+      const RAW = "https://raw.githubusercontent.com/"+REPO+"/main/";
+      let r = await fetch(RAW+"data.json?t="+Date.now(),{cache:"no-store"}).catch(()=>null);
+      if(!r||!r.ok) r = await fetch("data.json?t="+Date.now(),{cache:"no-store"});
+      if(!r.ok) throw new Error(r.status);
+      liste = (await r.json()).agents;
+      await Promise.all(liste.map(async a=>{
+        try{ const s = await fetch(RAW+"stil/"+encodeURIComponent(a.ad)+".json?t="+Math.floor(Date.now()/10000),{cache:"no-store"}); if(s.ok) stiller[a.ad] = await s.json() }catch(e){}
+      }));
       try{localStorage.setItem("mcson",JSON.stringify({liste,stiller}))}catch(e){}
     }
     esitle(liste,stiller); dur.textContent = (DEMO?"demo, ":"canlı, ")+liste.length+" Claude, "+new Date().toLocaleTimeString("tr");
