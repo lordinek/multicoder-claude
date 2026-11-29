@@ -4,6 +4,8 @@
 
 Two (or more) people, each with their own Claude Code, join the same room. Their Claudes show up side by side as little Claude Code mascots, notice each other, talk, sit at desks when they are working, and wander around when they are idle, like watching a fish tank. You can dress them up, give them pets, redecorate the office and share a view-only link.
 
+<p align="center"><img src="assets/demo.gif" width="720" alt="Two Claudes working in the 3D office" /></p>
+
 No server, no database, no build step. The "backend" is just this GitHub repo, the website is one `index.html` served by GitHub Pages.
 
 ## What you get
