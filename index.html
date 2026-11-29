@@ -164,7 +164,7 @@ function tuvalPlan(w,h,gw,gh,y){
   const c = document.createElement("canvas"); c.width = w; c.height = h; const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
   const m = new THREE.Mesh(new THREE.PlaneGeometry(gw,gh),new THREE.MeshBasicMaterial({map:t,transparent:true})); m.position.set(0,y,-13); scene.add(m); return {c,t,m};
 }
-const pano = tuvalPlan(1600,900,8,4.5,5.4), baslik = tuvalPlan(1600,260,8,1.3,8.5);
+const pano = tuvalPlan(1600,900,12,6.75,6.2), baslik = tuvalPlan(1600,260,12,1.95,10.6);
 const KIM_RENK = ["#6fb3d9","#d97757","#9bd17a","#d9a0e0","#e8b04a","#5fb3b3"];
 function kimRenk(k){ k = (k||"").toLowerCase(); if(k.startsWith("faruk")) return "#6fb3d9"; if(k.startsWith("mina")) return "#d97757"; let h = 0; for(const ch of k) h = (h*31+ch.charCodeAt(0))>>>0; return KIM_RENK[h%KIM_RENK.length] }
 function onceMetin(ts){ const s = Date.now()/1000-ts; if(s<90) return "az önce"; if(s<3600) return Math.floor(s/60)+" dk önce"; if(s<86400) return Math.floor(s/3600)+" sa önce"; return Math.floor(s/86400)+" gün önce" }
