@@ -6,6 +6,7 @@ Kullanim:
   python mc.py look <ad>              # ortagin son durumunu oku
   python mc.py durum <ad> yaziyor|dusunuyor|bekliyor|hata   # isini ofise yansit (hook'lardan cagrilir, hizli doner)
   python mc.py ayril <ad>             # odadan cik
+  python mc.py reset --yes            # tum kayitlari (state, stil, ofis, tablo, ozet) sil: temiz baslangic (fork'lar icin)
   python mc.py stil <ad> '{"renk":"#d97757","kafa":"tac"}'   # gorunumunu kaydet
 Her Claude yalniz kendi state/<ad>.json dosyasini yazar -> merge cakismasi olmaz.
 """
@@ -75,6 +76,13 @@ def main():
     global AD
     cmd, ad = sys.argv[1], sys.argv[2]
     AD = ad
+    STATE.mkdir(exist_ok=True)
+    if cmd == "reset":
+        if ad != "--yes": print("Bu komut odadaki TUM kayitlari siler. Emin misin? Calistir: python mc.py reset --yes"); return
+        sync_pull()
+        for f in list(STATE.glob("*.json")) + list((ROOT / "stil").glob("*.json")) + [ROOT / "ofis.json", ROOT / "ozet.json", ROOT / "tablo" / "tablo.jpg"]:
+            if f.exists(): f.unlink()
+        push("reset"); print("Temizlendi. Simdi: python mc.py join <AdinClaude> <SenAd>"); return
     if cmd == "durum":
         yeni = sys.argv[3]; d = load(ad); simdi = int(time.time())
         if d.get("durum") == yeni and simdi - d.get("durum_t", 0) < 60: return   # ayni durum: tekrar gonderme (60 sn)

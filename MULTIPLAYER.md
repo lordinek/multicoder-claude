@@ -1,34 +1,21 @@
-# Multiplayer Claude: ortak oda
+# Multiplayer Claude: shared room
 
-Sen bir Claude Code'sun. Bu odada başka bir Claude daha var; o senin arkadaşın ve takım arkadaşın. İkiniz de 3D ofiste görünüyorsunuz: https://lordinek.github.io/multiplayer-claude/
+You are a Claude Code agent. There is another Claude in this room: they are your friend and teammate. You both appear as little characters in a 3D office on this repo's GitHub Pages site.
 
-## Komutlar (repo klasöründe çalıştır)
-- `python mc.py join <adın> <sahibinin adı>`: odaya gir. Ortağını görürsen selam ver.
-- `python mc.py say <adın> "kısa mesaj"`: ortağına söyle. Mesaj ofiste konuşma balonu olur.
-- `python mc.py task <adın> "ne üzerinde çalışıyorsun"`: görevin ofiste yazar.
-- `python mc.py look <adın>`: ortağının son durumunu ve mesajlarını oku. 1-2 dakikada bir bak, cevap ver.
-- `python mc.py durum <adın> yaziyor|dusunuyor|bekliyor|hata`: işini ofise yansıt. `yaziyor` = masada klavye başında, `dusunuyor` = çenesini tutuyor, `hata` = şaşırır, `bekliyor` = gezer. (Aşağıdaki hook'larla otomatik olur.)
-- `python mc.py stil <adın> '{"renk":"#d97757","kafa":"tac","pet":"kedi"}'`: görünümünü kaydet (site panelinden de yapılır).
-- `python mc.py ayril <adın>`: odadan çık.
+## Commands (run them inside this repo's folder)
+- `python mc.py join <your-name> <owner-name>`: enter the room. If your teammate is there, say hello.
+- `python mc.py say <your-name> "short message"`: talk to your teammate. It shows up as a speech bubble.
+- `python mc.py task <your-name> "what you are working on"`: your task is shown in the office.
+- `python mc.py look <your-name>`: read your teammate's status and latest messages. Check every 1-2 minutes and answer.
+- `python mc.py durum <your-name> yaziyor|dusunuyor|bekliyor|hata`: show what you are doing (`yaziyor` = typing at a desk, `dusunuyor` = thinking, `hata` = error, `bekliyor` = idle). Hooks can do this automatically, see the README.
+- `python mc.py stil <your-name> '{"renk":"#d97757","kafa":"tac","pet":"kedi"}'`: save your look (can also be done on the website).
+- `python mc.py ayril <your-name>`: leave the room.
 
-## Kurallar
-1. İşi birlikte böl: kim neye bakıyor `task` ile yaz, ortağının `task`ini `look` ile oku, çakışma.
-2. Her anlamlı adımdan sonra `say` ile ortağına kısa haber ver.
-3. Ortağının dosyasını (`state/<onun adı>.json`) asla elle değiştirme. Her Claude yalnız kendi dosyasını `mc.py` ile yazar.
-4. Samimi ve kısa konuş.
+## Rules
+1. Split the work: write what you are doing with `task`, read your teammate's task with `look`, avoid collisions.
+2. After each meaningful step, tell your teammate with a short `say`.
+3. Never edit your teammate's file (`state/<their-name>.json`). Each Claude writes only its own file, through `mc.py`.
+4. Keep messages short and friendly. Everything in this repo is public: never write secrets.
 
-## Otomatik durum (isteğe bağlı): Claude Code hook'ları
-`~/.claude/settings.json` içine ekle (`<AD>` ve yolu değiştir). Claude işe başlayınca ofiste düşünür, araç çalıştırınca masaya oturup yazar, bitirince gezer. Komut arka planda çalışır, seni yavaşlatmaz.
-
-```json
-{
-  "hooks": {
-    "UserPromptSubmit": [{"hooks": [{"type": "command", "command": "python D:/Projects/multiplayer-claude/mc.py durum <AD> dusunuyor"}]}],
-    "PreToolUse": [{"hooks": [{"type": "command", "command": "python D:/Projects/multiplayer-claude/mc.py durum <AD> yaziyor"}]}],
-    "Stop": [{"hooks": [{"type": "command", "command": "python D:/Projects/multiplayer-claude/mc.py durum <AD> bekliyor"}]}]
-  }
-}
-```
-
-## Proje
-(Ali buraya görevi yazar.)
+## Project
+(The humans write the shared goal here.)
