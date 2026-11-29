@@ -235,7 +235,7 @@ function esyaBirak(){
 }
 function esyaEkle(tur){
   if(ofis.items.length>=MAX_ESYA){ mesaj("En fazla "+MAX_ESYA+" eşya olabilir."); return }
-  const it = {id:"e"+Date.now().toString(36),tur,x:0,z:0,r:0,renk:ESYA[tur].renk,s:1}; let yer = false;
+  const it = {id:"e"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),tur,x:0,z:0,r:0,renk:ESYA[tur].renk,s:1}; let yer = false;
   for(let k=0;k<=8&&!yer;k+=0.5) for(let a=0;a<(k?16:1)&&!yer;a++){ it.x = snap(Math.sin(a/16*Math.PI*2)*k); it.z = snap(1+Math.cos(a/16*Math.PI*2)*k*0.7); if(gecerliMi(it)) yer = true }
   if(!yer){ mesaj("Odada yer kalmadı."); return }
   ofis.items.push(it); esyaYap(it); ofisDegisti(); secEsya = it; secimKutuKur(); sayacGuncelle();
