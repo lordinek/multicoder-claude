@@ -307,7 +307,7 @@ async function ofisUzak(){
 box(1.2,0.8,0.06,0xf6efe4,-1.4,2.5,Z0+0.04,scene,false); box(1.05,0.65,0.07,0xd97757,-1.4,2.5,Z0+0.05,scene,false);
 
 /* ---------- tablo (kanepenin üstü) ---------- */
-const RAWK = "https://raw.githubusercontent.com/"+REPO+"/main/";
+let RAWK = "https://raw.githubusercontent.com/"+REPO+"/main/"; // cek() en son commit kimliğiyle günceller (raw önbelleği 5 dk eski kalıyor)
 const TABLO_W = 1.6, TABLO_H = 1.0;
 const tabloTuval = document.createElement("canvas"); tabloTuval.width = 1280; tabloTuval.height = 800;
 const tabloTex = new THREE.CanvasTexture(tabloTuval); tabloTex.colorSpace = THREE.SRGBColorSpace; tabloTex.anisotropy = 4;
@@ -968,8 +968,16 @@ async function blob(sha){
   if(!r.ok) throw new Error(r.status);
   const d = dec((await r.json()).content); try{localStorage.setItem(k,JSON.stringify(d))}catch(e){} return d;
 }
+let shaEtag = null, shaDeger = null;
+async function sonSha(){ // tek ve ucuz istek: 304 dönerse sınırdan sayılmaz
+  const h = {Accept:"application/vnd.github.sha"}, tok = tokenAl(); if(tok) h.Authorization = "Bearer "+tok; if(shaEtag) h["If-None-Match"] = shaEtag;
+  const r = await fetch("https://api.github.com/repos/"+REPO+"/commits/main",{headers:h,cache:"no-cache"});
+  if(r.status===304) return shaDeger; if(!r.ok) throw new Error(r.status);
+  shaEtag = r.headers.get("etag"); shaDeger = (await r.text()).trim(); return shaDeger;
+}
 async function cek(){
   const dur = document.getElementById("durum");
+  if(!DEMO){ try{ RAWK = "https://raw.githubusercontent.com/"+REPO+"/"+(await sonSha())+"/" }catch(e){ if(!shaDeger) RAWK = "https://raw.githubusercontent.com/"+REPO+"/main/" } }
   try{
     let liste = [], stiller = {};
     if(DEMO) liste = demoVeri();

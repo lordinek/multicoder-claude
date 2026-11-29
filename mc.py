@@ -77,7 +77,7 @@ def main():
     AD = ad
     if cmd == "durum":
         yeni = sys.argv[3]; d = load(ad); simdi = int(time.time())
-        if d.get("durum") == yeni and simdi - d.get("durum_t", 0) < 40: return   # ayni durum: tekrar gonderme
+        if d.get("durum") == yeni and simdi - d.get("durum_t", 0) < 60: return   # ayni durum: tekrar gonderme (60 sn)
         d["durum"] = yeni; d["durum_t"] = simdi; save(d); arka_plan("_gonder", ad, "durum: " + yeni); return
     if cmd == "_gonder":
         if not kilit_al(): return   # baska bir gonderim suruyor; o bizim degisikligi de alir
