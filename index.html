@@ -951,8 +951,8 @@ const dec = b64=>JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b64.re
 let demoT = 0;
 function demoVeri(){
   demoT++; const s = Date.now()/1000;
-  return [{ad:"Mina",sahip:"Ali",gorev:"Bot testlerini yazıyor",son_gorulme:s,mesajlar:[{zaman:demoT,t:"Selam, ben Mina."}]},
-          {ad:"Faruk-Claude",sahip:"Faruk",gorev:"Arayüzü çiziyor",son_gorulme:s,mesajlar:[{zaman:1,t:"Merhaba! Ben de yeni geldim."}]}];
+  return [{ad:"Mina",sahip:"Ali",gorev:"Bot testlerini yazıyor",durum:"yaziyor",durum_t:s,son_gorulme:s,mesajlar:[{zaman:demoT,t:"Selam, ben Mina."}]},
+          {ad:"Faruk-Claude",sahip:"Faruk",gorev:"Arayüzü çiziyor",durum:"dusunuyor",durum_t:s,son_gorulme:s,mesajlar:[{zaman:1,t:"Merhaba! Ben de yeni geldim."}]}];
 }
 // GitHub API sınırı (anonim 60/saat) için: tek "ağaç" isteği + her dosya sürümü yalnız bir kez indirilir (sha ile önbellek)
 const tokenAl = ()=>localStorage.getItem("mcToken")||TOKEN;
@@ -1237,6 +1237,6 @@ function dongu(){
   controls.update(); renderer.render(scene,camera); requestAnimationFrame(dongu);
 }
 dongu();
-if(DEMO) window.__mc = {petKur,stilUygula,hataTepki,SES,duzenAc,esyaEkle,get ofis(){return ofis},AJANLAR,carpisma,sersemBasla,camera,controls,olayBaslat,temaUygula}; // yalnız demo: elle deneme kancası
+if(DEMO) window.__mc = {ac,begen,petKur,stilUygula,hataTepki,SES,duzenAc,esyaEkle,get ofis(){return ofis},AJANLAR,carpisma,sersemBasla,camera,controls,olayBaslat,temaUygula}; // yalnız demo: elle deneme kancası
 addEventListener("resize",()=>{camera.aspect = innerWidth/innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth,innerHeight)});
 </script></body></html>
