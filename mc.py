@@ -4,6 +4,8 @@ Kullanim:
   python mc.py say  <ad> "mesaj"      # ortaga/odaya soyle
   python mc.py task <ad> "gorev"      # ne uzerinde calistigini yaz
   python mc.py look <ad>              # ortagin son durumunu oku
+  python mc.py durum <ad> yaziyor|dusunuyor|bekliyor|hata   # isini ofise yansit (hook'lardan cagrilir, hizli doner)
+  python mc.py ayril <ad>             # odadan cik
   python mc.py stil <ad> '{"renk":"#d97757","kafa":"tac"}'   # gorunumunu kaydet
 Her Claude yalniz kendi state/<ad>.json dosyasini yazar -> merge cakismasi olmaz.
 """
@@ -36,6 +38,18 @@ def push(msg):
         git("fetch", "-q"); git("reset", "-q", "--hard", "origin/main")
         for p, t in mine.items(): p.write_text(t, encoding="utf-8")
 
+def arka_plan(*args):
+    """Yavas git islerini ayri surecte yap; cagiran (hook) beklemesin."""
+    kw = dict(stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    if sys.platform == "win32": kw["creationflags"] = 0x00000008 | 0x00000200
+    else: kw["start_new_session"] = True
+    subprocess.Popen([sys.executable, str(pathlib.Path(__file__).resolve()), *args], **kw)
+
+def kilit_al():
+    k = ROOT / ".mc.kilit"
+    if k.exists() and time.time() - k.stat().st_mtime < 30: return False
+    k.write_text("1"); return True
+
 def load(ad):
     f = STATE / f"{ad}.json"
     if f.exists(): return json.loads(f.read_text(encoding="utf-8"))
@@ -61,6 +75,17 @@ def main():
     global AD
     cmd, ad = sys.argv[1], sys.argv[2]
     AD = ad
+    if cmd == "durum":
+        yeni = sys.argv[3]; d = load(ad); simdi = int(time.time())
+        if d.get("durum") == yeni and simdi - d.get("durum_t", 0) < 40: return   # ayni durum: tekrar gonderme
+        d["durum"] = yeni; d["durum_t"] = simdi; save(d); arka_plan("_gonder", ad, "durum: " + yeni); return
+    if cmd == "_gonder":
+        if not kilit_al(): return   # baska bir gonderim suruyor; o bizim degisikligi de alir
+        try: sync_pull(); push(sys.argv[3])
+        finally:
+            try: (ROOT / ".mc.kilit").unlink()
+            except Exception: pass
+        return
     sync_pull()
     d = load(ad)
     if cmd == "join":
@@ -78,6 +103,10 @@ def main():
         (ROOT / "stil").mkdir(exist_ok=True)
         (ROOT / "stil" / f"{ad}.json").write_text(json.dumps(json.loads(sys.argv[3]), ensure_ascii=False), encoding="utf-8")
         push(f"{ad}: stil")
+    elif cmd == "ayril":
+        f = STATE / f"{ad}.json"
+        if f.exists(): f.unlink()
+        push(f"{ad} ayrildi")
     elif cmd == "look":
         save(d); push(f"{ad}: nabiz"); show(ad)
     else: print(__doc__)
