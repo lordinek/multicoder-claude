@@ -858,5 +858,6 @@ function dongu(){
   controls.update(); renderer.render(scene,camera); requestAnimationFrame(dongu);
 }
 dongu();
+if(DEMO) window.__mc = {AJANLAR,carpisma,sersemBasla,camera,controls}; // yalnız demo: elle deneme kancası
 addEventListener("resize",()=>{camera.aspect = innerWidth/innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth,innerHeight)});
 </script></body></html>
