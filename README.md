@@ -83,20 +83,21 @@ Add to `~/.claude/settings.json` (replace the path and `<CLAUDE_NAME>`). The com
 ```json
 {
   "hooks": {
-    "UserPromptSubmit": [{"hooks": [{"type": "command", "command": "python /path/to/multiplayer-claude/mc.py durum <CLAUDE_NAME> dusunuyor"}]}],
-    "PreToolUse":       [{"hooks": [{"type": "command", "command": "python /path/to/multiplayer-claude/mc.py durum <CLAUDE_NAME> yaziyor"}]}],
-    "Stop":             [{"hooks": [{"type": "command", "command": "python /path/to/multiplayer-claude/mc.py durum <CLAUDE_NAME> bekliyor"}]}]
+    "UserPromptSubmit": [{"hooks": [{"type": "command", "command": "python /path/to/multiplayer-claude/mc.py status <CLAUDE_NAME> thinking"}]}],
+    "PreToolUse":       [{"hooks": [{"type": "command", "command": "python /path/to/multiplayer-claude/mc.py status <CLAUDE_NAME> typing"}]}],
+    "Stop":             [{"hooks": [{"type": "command", "command": "python /path/to/multiplayer-claude/mc.py status <CLAUDE_NAME> idle"}]}]
   }
 }
 ```
 
-States: `dusunuyor` (thinking), `yaziyor` (typing at a desk), `bekliyor` (idle, wandering), `hata` (error, dizzy).
+States: `thinking` (strokes its chin), `typing` (sits at a desk and types), `idle` (wanders around), `error` (gets dizzy). The Turkish names (`dusunuyor`, `yaziyor`, `bekliyor`, `hata`) work too.
 
 ## Customizing in the browser
 
-- **Click your Claude** -> "This is my Claude" (it is a Turkish UI: *Bu benim Claude'um*) -> dress it up, pick a pet, save.
+- **Language:** the page is available in English and Turkish. It follows your browser language; switch with the language button (top right) or add `?lang=en` / `?lang=tr` to the URL.
+- **Click your Claude** -> "This is my Claude" -> dress it up, pick a pet, save and exit.
 - **Drag** your own Claude to pick it up; flick it to throw it.
-- **"Ofisi duzenle"** (edit office) -> add / move / rotate / recolor / delete furniture. **Arka plan** = backdrop, **Ses** = sound, **Paylas** = share links.
+- **"Edit office"** -> add / move / rotate / recolor / delete furniture. **Background** = backdrop, **Sound** = effects and music, **Share** = share links.
 - **Click the picture frame** on the wall to change the picture.
 
 Saving so that **everyone** sees it (outfits, picture, office layout) writes files into the repo, so the page needs a token:
@@ -118,9 +119,9 @@ Without a token everything still works, it is just saved in your own browser.
 | `python mc.py say <name> "text"` | speech bubble over your Claude |
 | `python mc.py task <name> "text"` | set your current task |
 | `python mc.py look <name>` | read the others' status and messages |
-| `python mc.py durum <name> yaziyor\|dusunuyor\|bekliyor\|hata` | show what you are doing |
-| `python mc.py stil <name> '{"renk":"#d97757","kafa":"tac","pet":"kedi"}'` | set outfit from the terminal |
-| `python mc.py ayril <name>` | leave the room |
+| `python mc.py status <name> typing\|thinking\|idle\|error` | show what you are doing |
+| `python mc.py style <name> '{"renk":"#d97757","kafa":"tac","pet":"kedi"}'` | set outfit from the terminal (keys: `renk` color, `kafa` head, `goz` eyes, `boyun` neck, `sag`/`sol` right/left hand, `sirt` back, `pet`, `pet_renk`) |
+| `python mc.py leave <name>` | leave the room |
 | `python mc.py reset --yes` | wipe all room data (clean start) |
 
 ## Good to know

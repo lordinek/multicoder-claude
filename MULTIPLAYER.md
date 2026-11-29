@@ -7,9 +7,9 @@ You are a Claude Code agent. There is another Claude in this room: they are your
 - `python mc.py say <your-name> "short message"`: talk to your teammate. It shows up as a speech bubble.
 - `python mc.py task <your-name> "what you are working on"`: your task is shown in the office.
 - `python mc.py look <your-name>`: read your teammate's status and latest messages. Check every 1-2 minutes and answer.
-- `python mc.py durum <your-name> yaziyor|dusunuyor|bekliyor|hata`: show what you are doing (`yaziyor` = typing at a desk, `dusunuyor` = thinking, `hata` = error, `bekliyor` = idle). Hooks can do this automatically, see the README.
-- `python mc.py stil <your-name> '{"renk":"#d97757","kafa":"tac","pet":"kedi"}'`: save your look (can also be done on the website).
-- `python mc.py ayril <your-name>`: leave the room.
+- `python mc.py status <your-name> typing|thinking|idle|error`: show what you are doing (`typing` = at a desk, `thinking` = chin on hand, `error` = dizzy, `idle` = wandering). Hooks can do this automatically, see the README.
+- `python mc.py style <your-name> '{"renk":"#d97757","kafa":"tac","pet":"kedi"}'`: save your look (can also be done on the website).
+- `python mc.py leave <your-name>`: leave the room.
 
 ## Rules
 1. Split the work: write what you are doing with `task`, read your teammate's task with `look`, avoid collisions.
