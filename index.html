@@ -638,7 +638,7 @@ function ac(a){
   const c = document.createElement("button"); c.className = "btn"; c.textContent = "Vazgeç"; c.onclick = ()=>{stilUygula(a,a.kayitli||a.stil); kapat()};
   k.onclick = ()=>{kaydet(a,taslak)};
   ke.onclick = ()=>{ke.disabled = true; kaydet(a,taslak).then(()=>kapat())};
-  const w = document.createElement("div"); w.className = "alt2 ust"; w.append(ke,k,c); alt.after(w);
+  const w = document.createElement("div"); w.className = "alt2 ust"; w.append(ke,c); alt.after(w);
   const ms = document.createElement("div"); ms.id = "mesaj"; panel.appendChild(ms);
   const det = document.createElement("details"); const sm = document.createElement("summary"); sm.textContent = "Herkes görsün diye token";
   const aciklama = document.createElement("div"); aciklama.textContent = "GitHub token (yalnız bu repoda Contents: yazma izni). Tarayıcında saklanır, kimseye gönderilmez.";
