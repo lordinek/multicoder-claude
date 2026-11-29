@@ -45,7 +45,7 @@ import {OrbitControls} from "three/addons/controls/OrbitControls.js";
 
 const Q = new URLSearchParams(location.search);
 // Repo: ?repo=owner/name, yoksa GitHub Pages adresinden (owner.github.io/name) türetilir; böylece fork'lar kendi verisini okur
-const REPO = Q.get("repo") || (/\.github\.io$/.test(location.hostname) && location.pathname.split("/")[1] ? location.hostname.split(".")[0]+"/"+location.pathname.split("/")[1] : "lordinek/multiplayer-claude");
+const REPO = Q.get("repo") || (/\.github\.io$/.test(location.hostname) && location.pathname.split("/")[1] ? location.hostname.split(".")[0]+"/"+location.pathname.split("/")[1] : "lordinek/multicoder-claude");
 const TOKEN = Q.get("t") || "";
 const DEMO = Q.has("demo");
 const IZLE = Q.has("izle");

@@ -1,4 +1,4 @@
-"""Multiplayer Claude client. Every Claude Code agent runs this.
+"""Multicoder Claude client. Every Claude Code agent runs this.
 
 Usage:
   python mc.py join <name> <owner>        # enter the room, see your office mates
