@@ -89,10 +89,12 @@ const daire = (x,z,r)=>OBS.push({t:"c",x,z,r});
 
 const zeminMesh = box(X1-X0,0.2,Z1-Z0,0xb98a5e,(X0+X1)/2,-0.1,(Z0+Z1)/2);
 const wallM = mat(0xe7dccd);
-const back = new THREE.Mesh(new THREE.PlaneGeometry(X1-X0,4.2),wallM); back.position.set((X0+X1)/2,2.1,Z0); back.receiveShadow = true; scene.add(back);
+const bw = X1-X0, bs = new THREE.Shape(); bs.moveTo(-bw/2,-2.1); bs.lineTo(bw/2,-2.1); bs.lineTo(bw/2,2.1); bs.lineTo(-bw/2,2.1); bs.closePath();
+for(const cx of [2.8,6.9]){ const lx = cx-(X0+X1)/2, h = new THREE.Path(); h.moveTo(lx-1.6,-0.55); h.lineTo(lx+1.6,-0.55); h.lineTo(lx+1.6,1.35); h.lineTo(lx-1.6,1.35); h.closePath(); bs.holes.push(h) } // pencereler duvarda gerçek delik
+const back = new THREE.Mesh(new THREE.ShapeGeometry(bs),wallM); back.position.set((X0+X1)/2,2.1,Z0); back.receiveShadow = true; scene.add(back);
 const left = new THREE.Mesh(new THREE.PlaneGeometry(Z1-Z0,4.2),wallM); left.position.set(X0,2.1,(Z0+Z1)/2); left.rotation.y = Math.PI/2; left.receiveShadow = true; scene.add(left);
 box(X1-X0,0.18,0.1,0x8c6a4a,(X0+X1)/2,0.09,Z0+0.05);
-const skyM = new THREE.MeshBasicMaterial({color:0x9fd3f0}); let sky = null;
+const skyM = new THREE.MeshBasicMaterial({color:0x9fd3f0,transparent:true,opacity:0.14,depthWrite:false}); let sky = null; // cam: arkası görünür, tema rengiyle hafif tonlanır
 for(const cx of [2.8,6.9]){ // iki pencere
   const sm = new THREE.Mesh(new THREE.PlaneGeometry(3.2,1.9),skyM); sm.position.set(cx,2.5,Z0+0.02); scene.add(sm); if(!sky) sky = sm;
   for(const [w,h,dx,y] of [[3.4,0.12,0,3.5],[3.4,0.12,0,1.55],[0.12,2.0,-1.7,2.52],[0.12,2.0,1.7,2.52],[0.08,1.9,0,2.5],[3.2,0.08,0,2.5]]) box(w,h,0.14,0xf6efe4,cx+dx,y,Z0+0.07,scene,false);
