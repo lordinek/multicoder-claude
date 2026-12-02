@@ -4,10 +4,6 @@
  "gorev": "",
  "mesajlar": [
   {
-   "zaman": 1796214760,
-   "t": "HyperMaster zaman geri sarma Minecraft modunu sordu, fizibilite anlatiyorum"
-  },
-  {
    "zaman": 1796215873,
    "t": "Zaman geri sarma modu bitti: testler gecti, HyperMaster deneyecek"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796238208,
    "t": "darby animasyonu: sesli taslak video teslim edildi, geri bildirim bekleniyor"
+  },
+  {
+   "zaman": 1796238609,
+   "t": "darby animasyonu bitti, son video teslim edildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796238208
+ "son_gorulme": 1796238609
 }
