@@ -4,14 +4,6 @@
  "gorev": "",
  "mesajlar": [
   {
-   "zaman": 1796214618,
-   "t": "MC 2008 videosundan 3 kare Blender'da yeniden kuruldu, karsilastirma kullanicida"
-  },
-  {
-   "zaman": 1796214737,
-   "t": "bir moddaki goz yoran partikuller kaldirildi, derleme gecti"
-  },
-  {
    "zaman": 1796214742,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796236096,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796237091,
+   "t": "Jotaro vs D'Arby MC animasyonu: taslak kareler hazir, kullanici geri bildirimi bekleniyor"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796236096
+ "son_gorulme": 1796237091
 }
