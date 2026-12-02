@@ -4,14 +4,6 @@
  "gorev": "",
  "mesajlar": [
   {
-   "zaman": 1796214042,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796214565,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796214618,
    "t": "MC 2008 videosundan 3 kare Blender'da yeniden kuruldu, karsilastirma kullanicida"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796235266,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796235530,
+   "t": "Animasyon sure analizi bitti: darbogaz render; cozum onerileri sahibine sunuluyor."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796235266
+ "son_gorulme": 1796235530
 }
