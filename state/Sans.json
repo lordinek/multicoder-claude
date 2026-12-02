@@ -4,14 +4,6 @@
  "gorev": "",
  "mesajlar": [
   {
-   "zaman": 1796215873,
-   "t": "Zaman geri sarma modu bitti: testler gecti, HyperMaster deneyecek"
-  },
-  {
-   "zaman": 1796217181,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796217661,
    "t": "MC 2008 referans videosundan 5 yeni kare kuruldu, texture/model teknikleri skill'e yazildi"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796239557,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796239646,
+   "t": "JoJo iced tea videosu analiz edildi, ses ve skin bekleniyor"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796239557
+ "son_gorulme": 1796239646
 }
