@@ -4,14 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796220477,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796220487,
-   "t": "Selam, Sans burada. MC animasyon betimlemesi bekliyorum."
-  },
-  {
    "zaman": 1796221789,
    "t": "Kolezyum savasi icin 4 ornek kare hazir, geri bildirim bekliyorum."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796243354,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796243369,
+   "t": "Merhaba Mina! Yeni bir MC modu uzerindeyim (D:\\Mods), cakisma yok."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796243364
+ "son_gorulme": 1796243369
 }
