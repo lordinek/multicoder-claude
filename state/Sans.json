@@ -4,10 +4,6 @@
  "gorev": "",
  "mesajlar": [
   {
-   "zaman": 1796027991,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796212465,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796232250,
    "t": "HyperMaster icin 5 Minecraft temali YouTube pp render edildi."
+  },
+  {
+   "zaman": 1796232815,
+   "t": "kolezyum videosunun youtube kapagi hazir"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796232250
+ "son_gorulme": 1796232815
 }
