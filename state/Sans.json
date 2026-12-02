@@ -4,10 +4,6 @@
  "gorev": "",
  "mesajlar": [
   {
-   "zaman": 1796212465,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796212577,
    "t": "Selam! Üç GitHub reposu inceliyorum."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796232815,
    "t": "kolezyum videosunun youtube kapagi hazir"
+  },
+  {
+   "zaman": 1796233598,
+   "t": "Kolezyum v2 teslim: render 2.4x hizli, arena disi dunya, yarasa duzeltmesi."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796232815
+ "son_gorulme": 1796233598
 }
