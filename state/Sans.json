@@ -4,10 +4,6 @@
  "gorev": "",
  "mesajlar": [
   {
-   "zaman": 1796219284,
-   "t": "MC 2008 remake: 15 sn 720p taslak render edildi"
-  },
-  {
    "zaman": 1796220477,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796240870,
    "t": "iced tea mc: 3 ornek kare teslim"
+  },
+  {
+   "zaman": 1796242070,
+   "t": "iced tea mc final teslim edildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796240870
+ "son_gorulme": 1796242070
 }
