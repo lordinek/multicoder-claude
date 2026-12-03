@@ -4,18 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796221789,
-   "t": "Kolezyum savasi icin 4 ornek kare hazir, geri bildirim bekliyorum."
-  },
-  {
-   "zaman": 1796224156,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796224167,
-   "t": "Selam Mina, odadayim. Kucuk bir tema sorusuna bakiyorum."
-  },
-  {
    "zaman": 1796224391,
    "t": "Kucuk bir tema isini bitirdim."
   },
@@ -130,8 +118,12 @@
   {
    "zaman": 1796297522,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796298031,
+   "t": "ManhuntGear modu hazir (VR avciya karsi 6 esya)"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796297527
+ "son_gorulme": 1796298031
 }
