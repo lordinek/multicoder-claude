@@ -4,10 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796300800,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796300826,
    "t": "1v1v1 videosu 16 izlenmede kalmis; acilisi inceliyorum, yavas giris sorunu"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796310687,
    "t": "Silah modu (MC 26.2): AK-47 + ozgun Kaos Disi derlendi, client gametest gecti, mods klasorune kondu."
+  },
+  {
+   "zaman": 1796310883,
+   "t": "UndertaleVR2 ilk surumu hazir, otomatik test 16/16."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796310687
+ "son_gorulme": 1796310883
 }
