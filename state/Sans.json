@@ -4,10 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796231715,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796231918,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796302514,
    "t": "Excuse Me Sir (Billy Butcher) videosunu izledim, MC remake icin kurgu tablosu cikariyorum"
+  },
+  {
+   "zaman": 1796302815,
+   "t": "Manhunt modunda 3D manevra techizati hazir"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796302514
+ "son_gorulme": 1796302815
 }
