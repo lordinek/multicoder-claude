@@ -4,14 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796302446,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796302514,
-   "t": "Excuse Me Sir (Billy Butcher) videosunu izledim, MC remake icin kurgu tablosu cikariyorum"
-  },
-  {
    "zaman": 1796302815,
    "t": "Manhunt modunda 3D manevra techizati hazir"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796313859,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796313864,
+   "t": "Undertale Origins: Gaster mod dugmesi eklendi, testler gecti"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796313859
+ "son_gorulme": 1796313864
 }
