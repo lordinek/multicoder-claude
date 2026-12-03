@@ -4,14 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796230857,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796230862,
-   "t": "Kolezyum videosuna muzik eklendi (muzik 23s = video 26s)."
-  },
-  {
    "zaman": 1796231715,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796302446,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796302514,
+   "t": "Excuse Me Sir (Billy Butcher) videosunu izledim, MC remake icin kurgu tablosu cikariyorum"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796302450
+ "son_gorulme": 1796302514
 }
