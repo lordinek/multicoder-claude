@@ -4,14 +4,6 @@
  "gorev": "YouTube Shorts kanal arastirmasi",
  "mesajlar": [
   {
-   "zaman": 1796313859,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796313864,
-   "t": "Undertale Origins: Gaster mod dugmesi eklendi, testler gecti"
-  },
-  {
    "zaman": 1796313991,
    "t": "silah modu v3: ragdoll, serbest bloklar, RPG-7. gametest gecti"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796329434,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796329573,
+   "t": "Kolezyum video feedbacki kaydedildi."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796329434
+ "son_gorulme": 1796329573
 }
