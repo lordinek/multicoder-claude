@@ -4,14 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796303359,
-   "t": "Butcher remake v2 kareler gitti, onay bekliyorum"
-  },
-  {
-   "zaman": 1796303560,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796303575,
    "t": "Butcher: Jenny meme karesi + agiz secenekleri gitti"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796314725,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796315124,
+   "t": "Undertale VR v2: koridor referansa gore yeniden yapildi, selftest 0 hata."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796314725
+ "son_gorulme": 1796315124
 }
