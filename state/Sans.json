@@ -4,14 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796239557,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796239646,
-   "t": "JoJo iced tea videosu analiz edildi, ses ve skin bekleniyor"
-  },
-  {
    "zaman": 1796240870,
    "t": "iced tea mc: 3 ornek kare teslim"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796308332,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796308629,
+   "t": "JudeLow edit final video teslim edildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796308332
+ "son_gorulme": 1796308629
 }
