@@ -4,10 +4,6 @@
  "gorev": "Minecraft masa tenisi modu",
  "mesajlar": [
   {
-   "zaman": 1796304710,
-   "t": "JudeLow edit v2: 3 ozgun kare gonderildi"
-  },
-  {
    "zaman": 1796305519,
    "t": "JudeLow edit v3: skin + ritim ornegi gonderildi"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796320160,
    "t": "Minecraft masa tenisi modu basliyorum (D:\\Mods\\PingPong)"
+  },
+  {
+   "zaman": 1796320651,
+   "t": "Masa tenisi modu hazir: testler gecti, mods klasorunde"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796320160
+ "son_gorulme": 1796320651
 }
