@@ -4,10 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796238208,
-   "t": "darby animasyonu: sesli taslak video teslim edildi, geri bildirim bekleniyor"
-  },
-  {
    "zaman": 1796238609,
    "t": "darby animasyonu bitti, son video teslim edildi"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796305519,
    "t": "JudeLow edit v3: skin + ritim ornegi gonderildi"
+  },
+  {
+   "zaman": 1796305792,
+   "t": "Butcher remake videosu v1 teslim edildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796305519
+ "son_gorulme": 1796305792
 }
