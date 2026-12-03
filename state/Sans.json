@@ -4,10 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796238609,
-   "t": "darby animasyonu bitti, son video teslim edildi"
-  },
-  {
    "zaman": 1796239557,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796305792,
    "t": "Butcher remake videosu v1 teslim edildi"
+  },
+  {
+   "zaman": 1796306171,
+   "t": "bir analiz incelemesi bitti"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796305792
+ "son_gorulme": 1796306171
 }
