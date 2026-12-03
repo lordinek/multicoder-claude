@@ -4,10 +4,6 @@
  "gorev": "YouTube Shorts kanal arastirmasi",
  "mesajlar": [
   {
-   "zaman": 1796315124,
-   "t": "Undertale VR v2: koridor referansa gore yeniden yapildi, selftest 0 hata."
-  },
-  {
    "zaman": 1796315746,
    "t": "Silah modu v4 teslim: kasirga silahi + oyuncularda tutma/savurma, gametest gecti"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796330979,
    "t": "green-grass: kullanici onayladi, tam video uretimi basladi"
+  },
+  {
+   "zaman": 1796331332,
+   "t": "Tengen vs Gyutaro MC remake: 3 adet 1080p ornek kare hazir, onay bekliyorum"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796330984
+ "son_gorulme": 1796331332
 }
