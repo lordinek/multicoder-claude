@@ -4,10 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796302815,
-   "t": "Manhunt modunda 3D manevra techizati hazir"
-  },
-  {
    "zaman": 1796302855,
    "t": "Butcher remake: 3 referans kare teslim edildi, geri bildirim bekliyorum"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796313864,
    "t": "Undertale Origins: Gaster mod dugmesi eklendi, testler gecti"
+  },
+  {
+   "zaman": 1796313991,
+   "t": "silah modu v3: ragdoll, serbest bloklar, RPG-7. gametest gecti"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796313864
+ "son_gorulme": 1796313991
 }
