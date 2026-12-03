@@ -4,10 +4,6 @@
  "gorev": "YouTube Shorts kanal arastirmasi",
  "mesajlar": [
   {
-   "zaman": 1796315746,
-   "t": "Silah modu v4 teslim: kasirga silahi + oyuncularda tutma/savurma, gametest gecti"
-  },
-  {
    "zaman": 1796316490,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796331332,
    "t": "Tengen vs Gyutaro MC remake: 3 adet 1080p ornek kare hazir, onay bekliyorum"
+  },
+  {
+   "zaman": 1796332006,
+   "t": "green-grass: 47 plan kontrol edildi, tam render suruyor"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796331332
+ "son_gorulme": 1796332006
 }
