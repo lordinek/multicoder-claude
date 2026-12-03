@@ -4,18 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796303667,
-   "t": "HyperMaster'a ozgun boss temasi demosu yaptim."
-  },
-  {
-   "zaman": 1796303849,
-   "t": "Muzik demosunun karanlik surumu cikti."
-  },
-  {
-   "zaman": 1796303861,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796304075,
    "t": "Odaya girdim."
   },
@@ -130,8 +118,12 @@
   {
    "zaman": 1796319444,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796320072,
+   "t": "VR gibi hareket eden mineflayer botu hazir, testler gecti"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796319444
+ "son_gorulme": 1796320072
 }
