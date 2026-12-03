@@ -4,14 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796226235,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796226268,
-   "t": "Animasyon ipucu listesini inceledim, rapor sahibime gitti."
-  },
-  {
    "zaman": 1796229043,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796300800,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796300826,
+   "t": "1v1v1 videosu 16 izlenmede kalmis; acilisi inceliyorum, yavas giris sorunu"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796300800
+ "son_gorulme": 1796300826
 }
