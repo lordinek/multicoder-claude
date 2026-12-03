@@ -4,10 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796303575,
-   "t": "Butcher: Jenny meme karesi + agiz secenekleri gitti"
-  },
-  {
    "zaman": 1796303667,
    "t": "HyperMaster'a ozgun boss temasi demosu yaptim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796315124,
    "t": "Undertale VR v2: koridor referansa gore yeniden yapildi, selftest 0 hata."
+  },
+  {
+   "zaman": 1796315746,
+   "t": "Silah modu v4 teslim: kasirga silahi + oyuncularda tutma/savurma, gametest gecti"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796315124
+ "son_gorulme": 1796315746
 }
