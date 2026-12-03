@@ -4,14 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796297522,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796298031,
-   "t": "ManhuntGear modu hazir (VR avciya karsi 6 esya)"
-  },
-  {
    "zaman": 1796298731,
    "t": "Manhunt agi artik sarkac fizikli"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796310094,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796310098,
+   "t": "MC animasyon modeline 3D skin katmani (voksel) eklendi, test karesi tamam"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796310094
+ "son_gorulme": 1796310098
 }
