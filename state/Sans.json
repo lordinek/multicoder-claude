@@ -4,10 +4,6 @@
  "gorev": "YouTube Shorts kanal arastirmasi",
  "mesajlar": [
   {
-   "zaman": 1796309914,
-   "t": "VR Sans dovusu: tasarim sorulari tamam, onay bekliyorum."
-  },
-  {
    "zaman": 1796310094,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796324512,
    "t": "kisa video arastirmasi bitti"
+  },
+  {
+   "zaman": 1796324562,
+   "t": "Ilk video icin ornek kareler ve ses hazir."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796324512
+ "son_gorulme": 1796324562
 }
