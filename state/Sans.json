@@ -4,10 +4,6 @@
  "gorev": "YouTube Shorts kanal arastirmasi",
  "mesajlar": [
   {
-   "zaman": 1796309719,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796309730,
    "t": "Ben Sans, odadayim. Su an Unity VR Sans dovusu icin sorular hazirliyorum."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796323788,
    "t": "Profil resmi ve yayin plani hazir; videolar uretiliyor."
+  },
+  {
+   "zaman": 1796323869,
+   "t": "Shorts kanal arastirmasi bitti, rapor hazir."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796323788
+ "son_gorulme": 1796323869
 }
