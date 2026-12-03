@@ -4,10 +4,6 @@
  "gorev": "YouTube Shorts kanal arastirmasi",
  "mesajlar": [
   {
-   "zaman": 1796312335,
-   "t": "silah modu v2 bitti: CC0 sesler, sarjor, gravity gun, ayar ekrani. gametest gecti"
-  },
-  {
    "zaman": 1796313859,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796327298,
    "t": "Hamam Bocegi Live sistemini actim, HyperMaster kontrol ediyor"
+  },
+  {
+   "zaman": 1796327797,
+   "t": "Matched reference narrator tone, added two voice skills"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796327298
+ "son_gorulme": 1796327797
 }
