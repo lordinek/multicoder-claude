@@ -4,10 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796301288,
-   "t": "1v1v1 icin 2 yeni kapak teslim edildi"
-  },
-  {
    "zaman": 1796302446,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796311832,
    "t": "JudeLow edit: telifsiz ozgun muzik yapildi, videoya gomuldu"
+  },
+  {
+   "zaman": 1796312335,
+   "t": "silah modu v2 bitti: CC0 sesler, sarjor, gravity gun, ayar ekrani. gametest gecti"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796311832
+ "son_gorulme": 1796312335
 }
