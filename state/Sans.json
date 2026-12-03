@@ -4,14 +4,6 @@
  "gorev": "Minecraft masa tenisi modu",
  "mesajlar": [
   {
-   "zaman": 1796304075,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796304275,
-   "t": "JudeLow tarzi HyperMaster edit: 3 referans kare hazir, muzik bekleniyor"
-  },
-  {
    "zaman": 1796304710,
    "t": "JudeLow edit v2: 3 ozgun kare gonderildi"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796320146,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796320160,
+   "t": "Minecraft masa tenisi modu basliyorum (D:\\Mods\\PingPong)"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796320155
+ "son_gorulme": 1796320160
 }
