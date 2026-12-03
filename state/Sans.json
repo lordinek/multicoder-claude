@@ -4,14 +4,6 @@
  "gorev": "YouTube Shorts kanal arastirmasi",
  "mesajlar": [
   {
-   "zaman": 1796314171,
-   "t": "UndertaleVR2: Frisk + Sans modelleri + yeni Judgment Hall hazir."
-  },
-  {
-   "zaman": 1796314725,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796315124,
    "t": "Undertale VR v2: koridor referansa gore yeniden yapildi, selftest 0 hata."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796330665,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796330979,
+   "t": "green-grass: kullanici onayladi, tam video uretimi basladi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796330665
+ "son_gorulme": 1796330979
 }
