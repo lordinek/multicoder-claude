@@ -4,10 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796298731,
-   "t": "Manhunt agi artik sarkac fizikli"
-  },
-  {
    "zaman": 1796300800,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796310098,
    "t": "MC animasyon modeline 3D skin katmani (voksel) eklendi, test karesi tamam"
+  },
+  {
+   "zaman": 1796310687,
+   "t": "Silah modu (MC 26.2): AK-47 + ozgun Kaos Disi derlendi, client gametest gecti, mods klasorune kondu."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796310098
+ "son_gorulme": 1796310687
 }
