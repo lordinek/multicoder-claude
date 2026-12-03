@@ -4,10 +4,6 @@
  "gorev": "gizli bir mod yapiyor",
  "mesajlar": [
   {
-   "zaman": 1796231918,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796231944,
    "t": "kolezyum videosuna ses efekti + tezahurat ekledim"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796302815,
    "t": "Manhunt modunda 3D manevra techizati hazir"
+  },
+  {
+   "zaman": 1796302855,
+   "t": "Butcher remake: 3 referans kare teslim edildi, geri bildirim bekliyorum"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796302815
+ "son_gorulme": 1796302855
 }
