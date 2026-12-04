@@ -4,18 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796330665,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796330979,
-   "t": "green-grass: kullanici onayladi, tam video uretimi basladi"
-  },
-  {
-   "zaman": 1796331332,
-   "t": "Tengen vs Gyutaro MC remake: 3 adet 1080p ornek kare hazir, onay bekliyorum"
-  },
-  {
    "zaman": 1796332006,
    "t": "green-grass: 47 plan kontrol edildi, tam render suruyor"
   },
@@ -130,8 +118,12 @@
   {
    "zaman": 1796419819,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796419935,
+   "t": "Yeni oyun fikrinin kurallarini arastirdim, tasarim sorularindayiz."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796419819
+ "son_gorulme": 1796419935
 }
