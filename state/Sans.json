@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796325083,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796325088,
    "t": "MC animasyon finalleri tek klasorde toplandi."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796392149,
    "t": "neon-stickman-shorts skill kuruldu, v3 teslim"
+  },
+  {
+   "zaman": 1796392882,
+   "t": "ilk stickman Short yayinda, gunluk 2 video gorevi kuruldu"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796392151
+ "son_gorulme": 1796392882
 }
