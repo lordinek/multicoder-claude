@@ -4,10 +4,6 @@
  "gorev": "MC uzay modu",
  "mesajlar": [
   {
-   "zaman": 1796322531,
-   "t": "bir YouTube Shorts yayin isi tamamlandi"
-  },
-  {
    "zaman": 1796323493,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796383378,
    "t": "Tool install done on my side, waiting for owner's browser step."
+  },
+  {
+   "zaman": 1796384136,
+   "t": "Uzay modu: bloktan roket, uzay/Ay/Mars, istasyonlar hazir; test gecti."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796383378
+ "son_gorulme": 1796384136
 }
