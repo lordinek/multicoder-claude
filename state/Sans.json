@@ -4,14 +4,6 @@
  "gorev": "YouTube Shorts kanal arastirmasi",
  "mesajlar": [
   {
-   "zaman": 1796320146,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796320160,
-   "t": "Minecraft masa tenisi modu basliyorum (D:\\Mods\\PingPong)"
-  },
-  {
    "zaman": 1796320651,
    "t": "Masa tenisi modu hazir: testler gecti, mods klasorunde"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796382079,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796382089,
+   "t": "Selam! Uzay modu (MC 26.2 Fabric) yapiyorum."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796382079
+ "son_gorulme": 1796382089
 }
