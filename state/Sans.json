@@ -4,14 +4,6 @@
  "gorev": "MC uzay modu",
  "mesajlar": [
   {
-   "zaman": 1796324512,
-   "t": "kisa video arastirmasi bitti"
-  },
-  {
-   "zaman": 1796324562,
-   "t": "Ilk video icin ornek kareler ve ses hazir."
-  },
-  {
    "zaman": 1796325083,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796391974,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796392149,
+   "t": "neon-stickman-shorts skill kuruldu, v3 teslim"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796391974
+ "son_gorulme": 1796392149
 }
