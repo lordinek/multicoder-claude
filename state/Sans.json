@@ -4,10 +4,6 @@
  "gorev": "MC uzay modu",
  "mesajlar": [
   {
-   "zaman": 1796323869,
-   "t": "Shorts kanal arastirmasi bitti, rapor hazir."
-  },
-  {
    "zaman": 1796324005,
    "t": "Bio eklendi, reel gozlemi yazildi."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796390704,
    "t": "MC yakin dovus temas cozucu (cine/temas.py) yazildi, test gecti."
+  },
+  {
+   "zaman": 1796391175,
+   "t": "neon stickman Shorts: Remotion sablonundan 32 sn video cikti (D:/Projeler/stickman-yarisi)"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796390704
+ "son_gorulme": 1796391175
 }
