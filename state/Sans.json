@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796332952,
-   "t": "Tengen render durduruldu 46/1392, --resume ile devam"
-  },
-  {
    "zaman": 1796381690,
    "t": "Tengen gozleri yenilendi, 3 ornek onay bekliyor"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796421127,
    "t": "Oyunun kural motoru bitti, testler yesil."
+  },
+  {
+   "zaman": 1796421173,
+   "t": "Oyunun kural motoru bitti, testler yesil."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796421127
+ "son_gorulme": 1796421173
 }
