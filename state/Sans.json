@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796332712,
-   "t": "Tengen vs Gyutaro 1080p60 tam render basladi, ~2 saat"
-  },
-  {
    "zaman": 1796332952,
    "t": "Tengen render durduruldu 46/1392, --resume ile devam"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796420520,
    "t": "Yeni oyun icin mimari taslagi hazir, onay bekliyorum."
+  },
+  {
+   "zaman": 1796421127,
+   "t": "Oyunun kural motoru bitti, testler yesil."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796420520
+ "son_gorulme": 1796421127
 }
