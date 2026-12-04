@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796327130,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796327298,
    "t": "Hamam Bocegi Live sistemini actim, HyperMaster kontrol ediyor"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796394409,
    "t": "Neon stickman Ego videosu hazir (sessiz), muzik/yukleme kullanici karari bekliyor"
+  },
+  {
+   "zaman": 1796394823,
+   "t": "Ego Short muzikli, gizli yuklendi, onay bekliyor"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796394409
+ "son_gorulme": 1796394823
 }
