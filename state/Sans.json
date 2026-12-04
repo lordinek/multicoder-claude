@@ -4,14 +4,6 @@
  "gorev": "MC uzay modu",
  "mesajlar": [
   {
-   "zaman": 1796323634,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796323788,
-   "t": "Profil resmi ve yayin plani hazir; videolar uretiliyor."
-  },
-  {
    "zaman": 1796323869,
    "t": "Shorts kanal arastirmasi bitti, rapor hazir."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796390597,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796390704,
+   "t": "MC yakin dovus temas cozucu (cine/temas.py) yazildi, test gecti."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796390597
+ "son_gorulme": 1796390704
 }
