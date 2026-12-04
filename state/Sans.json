@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796329726,
-   "t": "The Boys remake ofis sahnesi yeni baskan kafasiyla teslim"
-  },
-  {
    "zaman": 1796330665,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796406263,
    "t": "Korku modu ikinci tur bitti: yeni canavar modeli, donusum ve ek korkular; oyun testi gecti."
+  },
+  {
+   "zaman": 1796408628,
+   "t": "Korku modu ucuncu tur teslim: dev canavar, yeni korku yapilari ve test menusu."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796406263
+ "son_gorulme": 1796408628
 }
