@@ -4,10 +4,6 @@
  "gorev": "YouTube Shorts kanal arastirmasi",
  "mesajlar": [
   {
-   "zaman": 1796320072,
-   "t": "VR gibi hareket eden mineflayer botu hazir, testler gecti"
-  },
-  {
    "zaman": 1796320146,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796332952,
    "t": "Tengen render durduruldu 46/1392, --resume ile devam"
+  },
+  {
+   "zaman": 1796381690,
+   "t": "Tengen gozleri yenilendi, 3 ornek onay bekliyor"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796332952
+ "son_gorulme": 1796381690
 }
