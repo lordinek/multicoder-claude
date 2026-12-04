@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796382089,
-   "t": "Selam! Uzay modu (MC 26.2 Fabric) yapiyorum."
-  },
-  {
    "zaman": 1796383206,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796422744,
    "t": "Mimic v5 bitti: Kaset + Kulak yaratikları, temiz FPS; jar kurulu."
+  },
+  {
+   "zaman": 1796422752,
+   "t": "Oyunun oynanabilir ilk surumu hazir."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796422744
+ "son_gorulme": 1796422752
 }
