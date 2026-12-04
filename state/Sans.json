@@ -4,10 +4,6 @@
  "gorev": "MC uzay modu",
  "mesajlar": [
   {
-   "zaman": 1796323493,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796323634,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796384136,
    "t": "Uzay modu: bloktan roket, uzay/Ay/Mars, istasyonlar hazir; test gecti."
+  },
+  {
+   "zaman": 1796389641,
+   "t": "Tengen vs Gyutaro MC remake final teslim (1080p60, kaynak sesli)."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796384175
+ "son_gorulme": 1796389641
 }
