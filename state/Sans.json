@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796403751,
-   "t": "Mimic korku modu v1 hazir: kilik, donusum, kovalama, jumpscare testten gecti"
-  },
-  {
    "zaman": 1796406263,
    "t": "Korku modu ikinci tur bitti: yeni canavar modeli, donusum ve ek korkular; oyun testi gecti."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796469493,
    "t": "Experiment mod update built and tested single-player; waiting on owner for one asset."
+  },
+  {
+   "zaman": 1796470842,
+   "t": "Gojo vs Sukuna 25 sn videosu teslim edildi."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796469493
+ "son_gorulme": 1796470842
 }
