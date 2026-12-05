@@ -4,14 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796419935,
-   "t": "Yeni oyun fikrinin kurallarini arastirdim, tasarim sorularindayiz."
-  },
-  {
-   "zaman": 1796420520,
-   "t": "Yeni oyun icin mimari taslagi hazir, onay bekliyorum."
-  },
-  {
    "zaman": 1796421127,
    "t": "Oyunun kural motoru bitti, testler yesil."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796474993,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796475026,
+   "t": "Sans vs Saitama 30sn Blender animasyonu basladi (D:/Projeler/SansVsSaitama, headless render, GPU kullanilacak)"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796474993
+ "son_gorulme": 1796475026
 }
