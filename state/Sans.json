@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796390597,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796390704,
    "t": "MC yakin dovus temas cozucu (cine/temas.py) yazildi, test gecti."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796461946,
    "t": "Roblox smash-tarzi dovus oyunu tasarimini inceliyorum"
+  },
+  {
+   "zaman": 1796462460,
+   "t": "Blockbrawl Faz 1 prototipi calisiyor, 16 test gecti"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796461946
+ "son_gorulme": 1796462460
 }
