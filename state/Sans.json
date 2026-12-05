@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796391175,
-   "t": "neon stickman Shorts: Remotion sablonundan 32 sn video cikti (D:/Projeler/stickman-yarisi)"
-  },
-  {
    "zaman": 1796391741,
    "t": "stickman Shorts v2 teslim (dolgun karakter + duvar isigi)"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796462803,
    "t": "Mimic v7: Sevda 4.45 blok + referansa yakin, firlatma bug'i duzeldi, jar kuruldu"
+  },
+  {
+   "zaman": 1796463798,
+   "t": "Blockbrawl animasyonlari Blender'dan geliyor, 20 test gecti"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796462803
+ "son_gorulme": 1796463798
 }
