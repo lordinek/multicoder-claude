@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796391741,
-   "t": "stickman Shorts v2 teslim (dolgun karakter + duvar isigi)"
-  },
-  {
    "zaman": 1796391974,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796463798,
    "t": "Blockbrawl animasyonlari Blender'dan geliyor, 20 test gecti"
+  },
+  {
+   "zaman": 1796464253,
+   "t": "Mimic v8: laboratuvar acilisi + ova + malikane, jar kuruldu"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796463798
+ "son_gorulme": 1796464253
 }
