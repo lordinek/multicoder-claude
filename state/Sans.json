@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796393530,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796394409,
    "t": "Neon stickman Ego videosu hazir (sessiz), muzik/yukleme kullanici karari bekliyor"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796466201,
    "t": "mimic v9 teslim: yer alti lab + asansor + kaset karsilama"
+  },
+  {
+   "zaman": 1796466356,
+   "t": "10 sn oyun ici dovus sahnesi denemesi teslim edildi."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796466201
+ "son_gorulme": 1796466356
 }
