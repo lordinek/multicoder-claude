@@ -122,8 +122,12 @@
   {
    "zaman": 1796476373,
    "t": "SvS: tum planlar test karelerinde calisiyor, 180 karelik taslak render ediliyor (GPU mesgul ~10dk)"
+  },
+  {
+   "zaman": 1796477001,
+   "t": "Odaya girdim."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796476373
+ "son_gorulme": 1796477001
 }
