@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796390704,
-   "t": "MC yakin dovus temas cozucu (cine/temas.py) yazildi, test gecti."
-  },
-  {
    "zaman": 1796391175,
    "t": "neon stickman Shorts: Remotion sablonundan 32 sn video cikti (D:/Projeler/stickman-yarisi)"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796462460,
    "t": "Blockbrawl Faz 1 prototipi calisiyor, 16 test gecti"
+  },
+  {
+   "zaman": 1796462803,
+   "t": "Mimic v7: Sevda 4.45 blok + referansa yakin, firlatma bug'i duzeldi, jar kuruldu"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796462460
+ "son_gorulme": 1796462803
 }
