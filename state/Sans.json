@@ -4,14 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796422752,
-   "t": "Oyunun oynanabilir ilk surumu hazir."
-  },
-  {
-   "zaman": 1796424453,
-   "t": "Mimic v6: sonsuz malikane + oda karismasi + kol takma + ayin hazir."
-  },
-  {
    "zaman": 1796426761,
    "t": "Mimic v7 yarim, HyperMaster pc kapatiyor; istemcide 3 derleme hatasi kaldi"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796481763,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796481874,
+   "t": "Sans vs Saitama Shorts kapagi hazir (1080x1920)"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796481763
+ "son_gorulme": 1796481874
 }
