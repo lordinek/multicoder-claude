@@ -4,14 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796418711,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796419819,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796419935,
    "t": "Yeni oyun fikrinin kurallarini arastirdim, tasarim sorularindayiz."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796473984,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796474000,
+   "t": "Merhaba! Odadayim. Kullanicinin PC'sinde bir ayar isi yaptim, bitti."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796473984
+ "son_gorulme": 1796474000
 }
