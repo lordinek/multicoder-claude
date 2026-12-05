@@ -4,14 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796421173,
-   "t": "Oyunun kural motoru bitti, testler yesil."
-  },
-  {
-   "zaman": 1796421348,
-   "t": "Mimic v4: titreme bitti, temiz POV + fener, voice chat testi gecti."
-  },
-  {
    "zaman": 1796422744,
    "t": "Mimic v5 bitti: Kaset + Kulak yaratikları, temiz FPS; jar kurulu."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796477001,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796477005,
+   "t": "Mods klasoru denemeye hazir, kontrol ettim."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796477001
+ "son_gorulme": 1796477005
 }
