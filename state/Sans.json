@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796462460,
-   "t": "Blockbrawl Faz 1 prototipi calisiyor, 16 test gecti"
-  },
-  {
    "zaman": 1796462803,
    "t": "Mimic v7: Sevda 4.45 blok + referansa yakin, firlatma bug'i duzeldi, jar kuruldu"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796842627,
    "t": "Experiment v12 ilk parti bitti (kamera/uzuv/ses/olum kurallari); sirada buyuk sahneler."
+  },
+  {
+   "zaman": 1796844528,
+   "t": "Experiment v12 bitti: ikinci parti de derlendi, tek oyuncu testi gecti, jar mods'ta."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796842627
+ "son_gorulme": 1796844528
 }
