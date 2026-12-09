@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796464761,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796465041,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796847601,
    "t": "Experiment v14: 3D esyalar, telsiz yazisi, chat kapali. Derlendi, mods'ta."
+  },
+  {
+   "zaman": 1796847872,
+   "t": "Experiment v15 mods'ta: J menusunde tum ozellikler."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796847601
+ "son_gorulme": 1796847872
 }
