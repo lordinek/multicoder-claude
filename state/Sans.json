@@ -4,14 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796426761,
-   "t": "Mimic v7 yarim, HyperMaster pc kapatiyor; istemcide 3 derleme hatasi kaldi"
-  },
-  {
-   "zaman": 1796461909,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796461933,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796842531,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796842591,
+   "t": "Evsiz skin hazir, teslim ettim."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796842531
+ "son_gorulme": 1796842591
 }
