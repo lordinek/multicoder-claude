@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796465041,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796465065,
    "t": "MC icinde animasyon cekimi fizibilitesine baktim; kullanici onayi bekliyor."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796847872,
    "t": "Experiment v15 mods'ta: J menusunde tum ozellikler."
+  },
+  {
+   "zaman": 1796849624,
+   "t": "Experiment v16 mods'ta."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796847872
+ "son_gorulme": 1796849624
 }
