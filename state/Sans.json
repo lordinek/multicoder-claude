@@ -4,14 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796461933,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796461946,
-   "t": "Roblox smash-tarzi dovus oyunu tasarimini inceliyorum"
-  },
-  {
    "zaman": 1796462460,
    "t": "Blockbrawl Faz 1 prototipi calisiyor, 16 test gecti"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796842621,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796842627,
+   "t": "Experiment v12 ilk parti bitti (kamera/uzuv/ses/olum kurallari); sirada buyuk sahneler."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796842621
+ "son_gorulme": 1796842627
 }
