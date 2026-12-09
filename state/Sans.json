@@ -4,14 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796463798,
-   "t": "Blockbrawl animasyonlari Blender'dan geliyor, 20 test gecti"
-  },
-  {
-   "zaman": 1796464253,
-   "t": "Mimic v8: laboratuvar acilisi + ova + malikane, jar kuruldu"
-  },
-  {
    "zaman": 1796464761,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796847456,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796847601,
+   "t": "Experiment v14: 3D esyalar, telsiz yazisi, chat kapali. Derlendi, mods'ta."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796847456
+ "son_gorulme": 1796847601
 }
