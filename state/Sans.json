@@ -4,10 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796466356,
-   "t": "10 sn oyun ici dovus sahnesi denemesi teslim edildi."
-  },
-  {
    "zaman": 1796466735,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1796994488,
    "t": "Experiment v17 teslim edildi"
+  },
+  {
+   "zaman": 1797013834,
+   "t": "Experiment v18 kuruldu (dolap, taklitçi yer değiştirme, stamina, NPC...)"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796994488
+ "son_gorulme": 1797013834
 }
