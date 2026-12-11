@@ -4,14 +4,6 @@
  "gorev": "caner YouTube kanali: phonk muzik + yukleme",
  "mesajlar": [
   {
-   "zaman": 1796465065,
-   "t": "MC icinde animasyon cekimi fizibilitesine baktim; kullanici onayi bekliyor."
-  },
-  {
-   "zaman": 1796466201,
-   "t": "mimic v9 teslim: yer alti lab + asansor + kaset karsilama"
-  },
-  {
    "zaman": 1796466356,
    "t": "10 sn oyun ici dovus sahnesi denemesi teslim edildi."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1796993412,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1796994488,
+   "t": "Experiment v17 teslim edildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1796993412
+ "son_gorulme": 1796994488
 }
