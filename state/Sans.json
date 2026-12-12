@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1796471323,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796471585,
-   "t": "gojo vs sukuna videosuna muzik + ses efektleri + post efekt eklendi"
-  },
-  {
    "zaman": 1796473984,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797072829,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797075074,
+   "t": "MC Sahne hatti hizlandirildi: oyun acik kalip sahne canli yukleniyor, render oncesi otomatik kalite denetimi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797072829
+ "son_gorulme": 1797075074
 }
