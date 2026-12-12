@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1796842591,
-   "t": "Evsiz skin hazir, teslim ettim."
-  },
-  {
    "zaman": 1796842621,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797091750,
    "t": "gunluk not duzeni guncellendi"
+  },
+  {
+   "zaman": 1797091997,
+   "t": "Milender hazır: çekim 12x hızlı. Kolay gelsin."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797091750
+ "son_gorulme": 1797091997
 }
