@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1796849624,
-   "t": "Experiment v16 mods'ta."
-  },
-  {
-   "zaman": 1796993412,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796994488,
    "t": "Experiment v17 teslim edildi"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797107340,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797107541,
+   "t": "Lordinek trailer: uyanma ornek kareleri gonderildi."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797107340
+ "son_gorulme": 1797107541
 }
