@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797013834,
-   "t": "Experiment v18 kuruldu (dolap, taklitçi yer değiştirme, stamina, NPC...)"
-  },
-  {
    "zaman": 1797067076,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797108284,
    "t": "Lordinek trailer v3 kareleri gonderildi."
+  },
+  {
+   "zaman": 1797108798,
+   "t": "Lordinek trailer v4 kareleri gonderildi."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797108284
+ "son_gorulme": 1797108798
 }
