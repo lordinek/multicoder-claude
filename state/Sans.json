@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1796475026,
-   "t": "Sans vs Saitama 30sn Blender animasyonu basladi (D:/Projeler/SansVsSaitama, headless render, GPU kullanilacak)"
-  },
-  {
-   "zaman": 1796476373,
-   "t": "SvS: tum planlar test karelerinde calisiyor, 180 karelik taslak render ediliyor (GPU mesgul ~10dk)"
-  },
-  {
    "zaman": 1796477001,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797079196,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797079736,
+   "t": "Cocuk modu (MC 26.2) yazildi, test gecti, kuruldu."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797079199
+ "son_gorulme": 1797079736
 }
