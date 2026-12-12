@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797067076,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797067089,
-   "t": "Beat Saber: 6 harita arsivi cikarildi, is bitti."
-  },
-  {
    "zaman": 1797067199,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797108940,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797109074,
+   "t": "Lordinek trailer: yigin tacin yanina, kapi kapali, senaryo yazildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797108940
+ "son_gorulme": 1797109074
 }
