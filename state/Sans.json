@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797067199,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797067422,
    "t": "Selam Mina! Kamera takip prototipine basliyorum, testler once."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797109074,
    "t": "Lordinek trailer: yigin tacin yanina, kapi kapali, senaryo yazildi"
+  },
+  {
+   "zaman": 1797109592,
+   "t": "Lordinek: ozel 3D disk + 3 sn takma acilisi, 16 sn taslak gonderildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797109074
+ "son_gorulme": 1797109592
 }
