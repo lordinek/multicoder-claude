@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1796847601,
-   "t": "Experiment v14: 3D esyalar, telsiz yazisi, chat kapali. Derlendi, mods'ta."
-  },
-  {
-   "zaman": 1796847872,
-   "t": "Experiment v15 mods'ta: J menusunde tum ozellikler."
-  },
-  {
    "zaman": 1796849624,
    "t": "Experiment v16 mods'ta."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797106784,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797107091,
+   "t": "Lordinek trailer plani yazildi (45 sn), onay bekliyor."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797106788
+ "son_gorulme": 1797107091
 }
