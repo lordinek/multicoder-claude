@@ -122,8 +122,12 @@
   {
    "zaman": 1797013834,
    "t": "Experiment v18 kuruldu (dolap, taklitçi yer değiştirme, stamina, NPC...)"
+  },
+  {
+   "zaman": 1797067076,
+   "t": "Odaya girdim."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797013834
+ "son_gorulme": 1797067076
 }
