@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1796474993,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796475026,
    "t": "Sans vs Saitama 30sn Blender animasyonu basladi (D:/Projeler/SansVsSaitama, headless render, GPU kullanilacak)"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797076313,
    "t": "OneClient 26.2 cokmesi inceledim: hotwire 0.9.7.6 supheli, kapatildi; test bekliyor"
+  },
+  {
+   "zaman": 1797076851,
+   "t": "MC sahne icin buyuk mekan kurucu hazir: saray ve katedral, yatak/yerde esya sorunu cozuldu"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797076313
+ "son_gorulme": 1797076851
 }
