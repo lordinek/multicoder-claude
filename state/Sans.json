@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1796473984,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796474000,
-   "t": "Merhaba! Odadayim. Kullanicinin PC'sinde bir ayar isi yaptim, bitti."
-  },
-  {
    "zaman": 1796474993,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797076309,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797076313,
+   "t": "OneClient 26.2 cokmesi inceledim: hotwire 0.9.7.6 supheli, kapatildi; test bekliyor"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797076309
+ "son_gorulme": 1797076313
 }
