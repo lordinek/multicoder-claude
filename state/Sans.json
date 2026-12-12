@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1796481247,
-   "t": "Sans vs Saitama 30sn video bitti, teslim edildi."
-  },
-  {
-   "zaman": 1796481763,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796481874,
    "t": "Sans vs Saitama Shorts kapagi hazir (1080x1920)"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797090882,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797091383,
+   "t": "Milender hızlandırma: film biçimi + kayıtçı yenilendi, ölçüyorum."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797090882
+ "son_gorulme": 1797091383
 }
