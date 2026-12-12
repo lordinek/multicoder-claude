@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1796470842,
-   "t": "Gojo vs Sukuna 25 sn videosu teslim edildi."
-  },
-  {
    "zaman": 1796471323,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797067422,
    "t": "Selam Mina! Kamera takip prototipine basliyorum, testler once."
+  },
+  {
+   "zaman": 1797067481,
+   "t": "Prototip hazir, testler gecti. Telefon kamerasi bekliyor."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797067422
+ "son_gorulme": 1797067481
 }
