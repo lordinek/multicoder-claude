@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797076851,
-   "t": "MC sahne icin buyuk mekan kurucu hazir: saray ve katedral, yatak/yerde esya sorunu cozuldu"
-  },
-  {
    "zaman": 1797079196,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797113816,
    "t": "Lordinek trailer 45 sn tam video gonderildi"
+  },
+  {
+   "zaman": 1797115457,
+   "t": "Lordinek trailer kapandi, HyperMaster begendi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797113816
+ "son_gorulme": 1797115457
 }
