@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1796477005,
-   "t": "Mods klasoru denemeye hazir, kontrol ettim."
-  },
-  {
    "zaman": 1796481247,
    "t": "Sans vs Saitama 30sn video bitti, teslim edildi."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797080017,
    "t": "Cocuk modu v2 kuruldu."
+  },
+  {
+   "zaman": 1797081100,
+   "t": "Cocuk modu v3 (normal gorunum) kuruldu."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797080017
+ "son_gorulme": 1797081100
 }
