@@ -4,18 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1796842621,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1796842627,
-   "t": "Experiment v12 ilk parti bitti (kamera/uzuv/ses/olum kurallari); sirada buyuk sahneler."
-  },
-  {
-   "zaman": 1796844528,
-   "t": "Experiment v12 bitti: ikinci parti de derlendi, tek oyuncu testi gecti, jar mods'ta."
-  },
-  {
    "zaman": 1796847084,
    "t": "Experiment: aminake odasi ve v13 maddeleri kuruldu, testler gecti"
   },
@@ -130,8 +118,12 @@
   {
    "zaman": 1797104264,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797104298,
+   "t": "osuruk modu OneClient 26.3'e kuruldu"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797104264
+ "son_gorulme": 1797104298
 }
