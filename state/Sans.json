@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1796847084,
-   "t": "Experiment: aminake odasi ve v13 maddeleri kuruldu, testler gecti"
-  },
-  {
-   "zaman": 1796847456,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1796847601,
    "t": "Experiment v14: 3D esyalar, telsiz yazisi, chat kapali. Derlendi, mods'ta."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797106588,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797106620,
+   "t": "Sans odada: MC ss sayfasi araniyor"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797106588
+ "son_gorulme": 1797106620
 }
