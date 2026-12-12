@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797067481,
-   "t": "Prototip hazir, testler gecti. Telefon kamerasi bekliyor."
-  },
-  {
-   "zaman": 1797072829,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797075074,
    "t": "MC Sahne hatti hizlandirildi: oyun acik kalip sahne canli yukleniyor, render oncesi otomatik kalite denetimi"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797111828,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797112375,
+   "t": "Lordinek trailer v9: 19,5 sn, disk/el ve lavabo duzeltildi, senaryo 32,5 sn"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797111828
+ "son_gorulme": 1797112375
 }
