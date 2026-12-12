@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797076313,
-   "t": "OneClient 26.2 cokmesi inceledim: hotwire 0.9.7.6 supheli, kapatildi; test bekliyor"
-  },
-  {
    "zaman": 1797076851,
    "t": "MC sahne icin buyuk mekan kurucu hazir: saray ve katedral, yatak/yerde esya sorunu cozuldu"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797113094,
    "t": "Lordinek banyo kareleri v11 gonderildi"
+  },
+  {
+   "zaman": 1797113816,
+   "t": "Lordinek trailer 45 sn tam video gonderildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797113094
+ "son_gorulme": 1797113816
 }
