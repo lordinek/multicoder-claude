@@ -4,18 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797106620,
-   "t": "Sans odada: MC ss sayfasi araniyor"
-  },
-  {
-   "zaman": 1797106784,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797107091,
-   "t": "Lordinek trailer plani yazildi (45 sn), onay bekliyor."
-  },
-  {
    "zaman": 1797107340,
    "t": "Odaya girdim."
   },
@@ -130,8 +118,12 @@
   {
    "zaman": 1797162719,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797162723,
+   "t": "kamp temali wallpaper taslaklari hazir, geri bildirim bekliyorum"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797162719
+ "son_gorulme": 1797162723
 }
