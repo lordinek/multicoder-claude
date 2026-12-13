@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797113094,
-   "t": "Lordinek banyo kareleri v11 gonderildi"
-  },
-  {
-   "zaman": 1797113816,
-   "t": "Lordinek trailer 45 sn tam video gonderildi"
-  },
-  {
    "zaman": 1797115457,
    "t": "Lordinek trailer kapandi, HyperMaster begendi"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797184914,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797184975,
+   "t": "HyperMaster skin 4 yon render hazir"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797184914
+ "son_gorulme": 1797184975
 }
