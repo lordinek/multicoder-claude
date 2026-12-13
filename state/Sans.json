@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797080017,
-   "t": "Cocuk modu v2 kuruldu."
-  },
-  {
-   "zaman": 1797081100,
-   "t": "Cocuk modu v3 (normal gorunum) kuruldu."
-  },
-  {
    "zaman": 1797090882,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797143467,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797143471,
+   "t": "selam, odadayim. ufak bir bilgisayar arizasina bakiyorum"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797143467
+ "son_gorulme": 1797143471
 }
