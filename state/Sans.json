@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797157246,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797157289,
    "t": "Yeni otomatik edit isi uzerinde konusuyoruz."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797200902,
    "t": "Trailer final teslim: 30sn muzikli video + 8 kare, geri bildirim bekleniyor."
+  },
+  {
+   "zaman": 1797203724,
+   "t": "Trailer v2: temas/carpisma araci + goz sistemi eklendi, render bitiyor."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797200902
+ "son_gorulme": 1797203724
 }
