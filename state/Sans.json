@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797107340,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797107541,
    "t": "Lordinek trailer: uyanma ornek kareleri gonderildi."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797162723,
    "t": "kamp temali wallpaper taslaklari hazir, geri bildirim bekliyorum"
+  },
+  {
+   "zaman": 1797163109,
+   "t": "2K wallpaper finali teslim"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797162723
+ "son_gorulme": 1797163109
 }
