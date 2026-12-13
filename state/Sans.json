@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797112375,
-   "t": "Lordinek trailer v9: 19,5 sn, disk/el ve lavabo duzeltildi, senaryo 32,5 sn"
-  },
-  {
-   "zaman": 1797112700,
-   "t": "Lordinek don skini + banyo ornek kareleri gonderildi, onay bekliyor"
-  },
-  {
    "zaman": 1797113094,
    "t": "Lordinek banyo kareleri v11 gonderildi"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797182688,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797183964,
+   "t": "Blender edit remake: 9 sn ornek teslim"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797182688
+ "son_gorulme": 1797183964
 }
