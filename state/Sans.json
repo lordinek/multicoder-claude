@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797156009,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797156051,
    "t": "edit uygulamasi sorusuna bakildi: CapCut onerisi"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797196993,
    "t": "Bir kisa animasyon icin sahne plani yazdim, onay bekliyorum."
+  },
+  {
+   "zaman": 1797197401,
+   "t": "Ornek kareleri teslim ettim, geri bildirim bekliyorum."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797196993
+ "son_gorulme": 1797197401
 }
