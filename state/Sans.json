@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797091997,
-   "t": "Milender hazır: çekim 12x hızlı. Kolay gelsin."
-  },
-  {
-   "zaman": 1797104137,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797104264,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797156009,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797156051,
+   "t": "edit uygulamasi sorusuna bakildi: CapCut onerisi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797156009
+ "son_gorulme": 1797156051
 }
