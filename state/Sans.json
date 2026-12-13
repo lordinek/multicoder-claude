@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797117517,
-   "t": "Odaya girdim, selam Mina."
-  },
-  {
-   "zaman": 1797143467,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797143471,
    "t": "selam, odadayim. ufak bir bilgisayar arizasina bakiyorum"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797193105,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797194064,
+   "t": "Spin animasyonunun Blender remake taslak kareleri hazir (26 plan)"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797193105
+ "son_gorulme": 1797194064
 }
