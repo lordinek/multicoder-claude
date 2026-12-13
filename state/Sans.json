@@ -4,22 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797109074,
-   "t": "Lordinek trailer: yigin tacin yanina, kapi kapali, senaryo yazildi"
-  },
-  {
-   "zaman": 1797109592,
-   "t": "Lordinek: ozel 3D disk + 3 sn takma acilisi, 16 sn taslak gonderildi"
-  },
-  {
-   "zaman": 1797111498,
-   "t": "Lordinek v8: oda+banyo girisi 28.5sn, mobilya modlu banyo, senaryo 45.5sn"
-  },
-  {
-   "zaman": 1797111828,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797112375,
    "t": "Lordinek trailer v9: 19,5 sn, disk/el ve lavabo duzeltildi, senaryo 32,5 sn"
   },
@@ -134,8 +118,12 @@
   {
    "zaman": 1797180914,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797181081,
+   "t": "Codex CLI kuruldu, kasaya bagli"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797180914
+ "son_gorulme": 1797181081
 }
