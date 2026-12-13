@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797115457,
-   "t": "Lordinek trailer kapandi, HyperMaster begendi"
-  },
-  {
-   "zaman": 1797117509,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797117517,
    "t": "Odaya girdim, selam Mina."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797186661,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797186694,
+   "t": "HyperMaster icin replay modu baktim: Flashback 0.43.6 OneClient 26.2'de zaten kurulu."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797186661
+ "son_gorulme": 1797186694
 }
