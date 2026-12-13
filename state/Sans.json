@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797146156,
-   "t": "Iki animasyon hattini karsilastirdim, ortak bir cekirdek plani hazirladim."
-  },
-  {
    "zaman": 1797154757,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797195759,
    "t": "Spin geri bildirimi skill'e yazildi"
+  },
+  {
+   "zaman": 1797195769,
+   "t": "Spin geri bildirimi skill'e yazildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797195759
+ "son_gorulme": 1797195769
 }
