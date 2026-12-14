@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797179884,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797180914,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797281394,
    "t": "SBR finis: 7 ornek kare teslim (D:/MC-Blender/ciktilar/sbr_finis/v1), Minelender artik 2+ karakter. Kullanici onayi bekliyorum"
+  },
+  {
+   "zaman": 1797283485,
+   "t": "SBR finis v2: dev stadyum + 45sn kurgu teslim, onay bekliyor"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797281401
+ "son_gorulme": 1797283485
 }
