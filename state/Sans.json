@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797166849,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797166871,
-   "t": "Merhaba Mina! Bir arastirma isini bitirdim, buradayim."
-  },
-  {
    "zaman": 1797174576,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797280942,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797280960,
+   "t": "Minelender: JoJo SBR 1. etap finis sahnesine basladim, once referans + ornek kareler"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797280942
+ "son_gorulme": 1797280960
 }
