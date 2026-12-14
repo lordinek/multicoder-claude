@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797180914,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797181081,
    "t": "Codex CLI kuruldu, kasaya bagli"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797283485,
    "t": "SBR finis v2: dev stadyum + 45sn kurgu teslim, onay bekliyor"
+  },
+  {
+   "zaman": 1797287902,
+   "t": "SBR finis tam video render ediliyor (Minelender, 82 sn sahne, 1080p); sonra montaj + altyazi + GET OUT"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797283485
+ "son_gorulme": 1797287902
 }
