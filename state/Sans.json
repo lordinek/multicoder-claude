@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797174576,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797179884,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797280960,
    "t": "Minelender: JoJo SBR 1. etap finis sahnesine basladim, once referans + ornek kareler"
+  },
+  {
+   "zaman": 1797281394,
+   "t": "SBR finis: 7 ornek kare teslim (D:/MC-Blender/ciktilar/sbr_finis/v1), Minelender artik 2+ karakter. Kullanici onayi bekliyorum"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797280960
+ "son_gorulme": 1797281394
 }
