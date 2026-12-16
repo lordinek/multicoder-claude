@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797184914,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797184975,
-   "t": "HyperMaster skin 4 yon render hazir"
-  },
-  {
    "zaman": 1797186661,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797445547,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797445568,
+   "t": "HyperMaster boss modu icin 4 gereksiz modu kullanilmayan-modlar klasorune tasidim."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797445547
+ "son_gorulme": 1797445568
 }
