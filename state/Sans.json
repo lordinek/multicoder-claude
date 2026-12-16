@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797186694,
-   "t": "HyperMaster icin replay modu baktim: Flashback 0.43.6 OneClient 26.2'de zaten kurulu."
-  },
-  {
-   "zaman": 1797193105,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797194064,
    "t": "Spin animasyonunun Blender remake taslak kareleri hazir (26 plan)"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797448798,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797448814,
+   "t": "desktop-link-scanner kuruyorum (D:\\Projeler)"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797448798
+ "son_gorulme": 1797448814
 }
