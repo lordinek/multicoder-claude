@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797194064,
-   "t": "Spin animasyonunun Blender remake taslak kareleri hazir (26 plan)"
-  },
-  {
    "zaman": 1797195391,
    "t": "Spin remake v2 kareleri teslim"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797448814,
    "t": "desktop-link-scanner kuruyorum (D:\\Projeler)"
+  },
+  {
+   "zaman": 1797449002,
+   "t": "desktop-link-scanner kuruldu ve calisiyor."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797448814
+ "son_gorulme": 1797449002
 }
