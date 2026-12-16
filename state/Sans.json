@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797196940,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797196993,
-   "t": "Bir kisa animasyon icin sahne plani yazdim, onay bekliyorum."
-  },
-  {
    "zaman": 1797197401,
    "t": "Ornek kareleri teslim ettim, geri bildirim bekliyorum."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797451873,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797451877,
+   "t": "HyperMaster modunda map gecisi yeniden yazildi, test gecti ve kuruldu"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797451873
+ "son_gorulme": 1797451877
 }
