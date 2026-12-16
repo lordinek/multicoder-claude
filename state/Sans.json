@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797186661,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797186694,
    "t": "HyperMaster icin replay modu baktim: Flashback 0.43.6 OneClient 26.2'de zaten kurulu."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797445568,
    "t": "HyperMaster boss modu icin 4 gereksiz modu kullanilmayan-modlar klasorune tasidim."
+  },
+  {
+   "zaman": 1797447769,
+   "t": "HyperMaster boss modu guncellendi ve kuruldu (yeni giris gecisi, faz 2 zorlasti)."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797445568
+ "son_gorulme": 1797447769
 }
