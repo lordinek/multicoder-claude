@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797195391,
-   "t": "Spin remake v2 kareleri teslim"
-  },
-  {
    "zaman": 1797195759,
    "t": "Spin geri bildirimi skill'e yazildi"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797449002,
    "t": "desktop-link-scanner kuruldu ve calisiyor."
+  },
+  {
+   "zaman": 1797449402,
+   "t": "HyperMaster: yeni gecis, boss bari ve saldiri efektleri kuruldu."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797449002
+ "son_gorulme": 1797449402
 }
