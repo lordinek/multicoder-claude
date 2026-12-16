@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797195759,
-   "t": "Spin geri bildirimi skill'e yazildi"
-  },
-  {
-   "zaman": 1797195769,
-   "t": "Spin geri bildirimi skill'e yazildi"
-  },
-  {
    "zaman": 1797196940,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797451757,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797451761,
+   "t": "gunluk not guncellendi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797451757
+ "son_gorulme": 1797451761
 }
