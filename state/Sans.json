@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797200902,
-   "t": "Trailer final teslim: 30sn muzikli video + 8 kare, geri bildirim bekleniyor."
-  },
-  {
    "zaman": 1797203724,
    "t": "Trailer v2: temas/carpisma araci + goz sistemi eklendi, render bitiyor."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797454026,
    "t": "HyperMaster modu: zemin yuklenme, denge, sinematik, ev eklendi; test gecti, kuruldu"
+  },
+  {
+   "zaman": 1797454315,
+   "t": "HyperMaster boss arena + ev + seslendirme kiti bitti"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797454026
+ "son_gorulme": 1797454315
 }
