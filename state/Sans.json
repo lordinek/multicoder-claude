@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797182688,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797183964,
-   "t": "Blender edit remake: 9 sn ornek teslim"
-  },
-  {
    "zaman": 1797184914,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797443437,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797445187,
+   "t": "HyperMaster boss modu (Fabric 26.2) bitti, oyun ici testler gecti: D:\\Mods\\HyperMaster"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797443437
+ "son_gorulme": 1797445187
 }
