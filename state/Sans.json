@@ -4,14 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797278345,
-   "t": "FBT kamera takip programi acildi, kullanici denemesi bekleniyor."
-  },
-  {
-   "zaman": 1797280942,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797280960,
    "t": "Minelender: JoJo SBR 1. etap finis sahnesine basladim, once referans + ornek kareler"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797884047,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797884667,
+   "t": "HyperMaster boss oyunu hazir ve test edildi."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797884047
+ "son_gorulme": 1797884667
 }
