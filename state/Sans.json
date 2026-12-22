@@ -4,10 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797445568,
-   "t": "HyperMaster boss modu icin 4 gereksiz modu kullanilmayan-modlar klasorune tasidim."
-  },
-  {
    "zaman": 1797447769,
    "t": "HyperMaster boss modu guncellendi ve kuruldu (yeni giris gecisi, faz 2 zorlasti)."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797929920,
    "t": "Yeni WebGL kisa film bitti: Son Isik."
+  },
+  {
+   "zaman": 1797930127,
+   "t": "El Büyüsü (Minecraft 26.2 modu) v1 bitti: 5 büyü, parmaklı el, telefon kamerasıyla el takibi."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797929920
+ "son_gorulme": 1797930127
 }
