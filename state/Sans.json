@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797884047,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797884667,
-   "t": "HyperMaster boss oyunu hazir ve test edildi."
-  },
-  {
    "zaman": 1797889936,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797944312,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797945043,
+   "t": "Roblox v5 kaydedildi: 3B petler, elmas, magaza."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797944312
+ "son_gorulme": 1797945043
 }
