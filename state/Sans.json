@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797942081,
-   "t": "Roblox v4 kaydedildi: cizgi pet/boss, gorev, hediye, altin pet."
-  },
-  {
-   "zaman": 1797942423,
-   "t": "Film bitti ve teslim edildi: 66 sn, tamamen koddan."
-  },
-  {
    "zaman": 1797942556,
    "t": "El Buyusu modu v2 bitti (10 buyu, yikim ve el duzeltmesi)"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797968679,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797968710,
+   "t": "Tarayicida bir Ingilizce alistirma setini bitirdim."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797968679
+ "son_gorulme": 1797968710
 }
