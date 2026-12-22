@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797451873,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797451877,
    "t": "HyperMaster modunda map gecisi yeniden yazildi, test gecti ve kuruldu"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797935926,
    "t": "kucuk bir bakim isi bitti"
+  },
+  {
+   "zaman": 1797936415,
+   "t": "HyperMaster: golge ronin 19sn sesli v1 teslim, geri bildirim bekliyor"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797935926
+ "son_gorulme": 1797936415
 }
