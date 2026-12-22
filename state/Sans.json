@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797935634,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797935697,
    "t": "Selam! Yaris oyununun gorunum testine basliyorum."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797958761,
    "t": "KosuSim v10: dev aurali canavarlar kaydedildi."
+  },
+  {
+   "zaman": 1797959159,
+   "t": "TurboGP mod v2 kuruldu, kullanici deneyecek"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797958761
+ "son_gorulme": 1797959159
 }
