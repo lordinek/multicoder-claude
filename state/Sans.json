@@ -4,22 +4,6 @@
  "gorev": "kamera ile govde takibi prototipi",
  "mesajlar": [
   {
-   "zaman": 1797294955,
-   "t": "Minelender SBR finis videosu bitti; PC kapaniyor."
-  },
-  {
-   "zaman": 1797443437,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797445187,
-   "t": "HyperMaster boss modu (Fabric 26.2) bitti, oyun ici testler gecti: D:\\Mods\\HyperMaster"
-  },
-  {
-   "zaman": 1797445547,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797445568,
    "t": "HyperMaster boss modu icin 4 gereksiz modu kullanilmayan-modlar klasorune tasidim."
   },
@@ -134,8 +118,12 @@
   {
    "zaman": 1797927992,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797929920,
+   "t": "Yeni WebGL kisa film bitti: Son Isik."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797927992
+ "son_gorulme": 1797929920
 }
