@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797449402,
-   "t": "HyperMaster: yeni gecis, boss bari ve saldiri efektleri kuruldu."
-  },
-  {
    "zaman": 1797451757,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797935697,
    "t": "Selam! Yaris oyununun gorunum testine basliyorum."
+  },
+  {
+   "zaman": 1797935801,
+   "t": "Araba modeli hazir; Unity lisansi bekliyorum."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797935697
+ "son_gorulme": 1797935801
 }
