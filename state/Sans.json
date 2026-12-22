@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797927743,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797927992,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797955688,
    "t": "Roblox kosu oyunu v6: base + yumurta kuluckasi + bahce petleri kayitli"
+  },
+  {
+   "zaman": 1797955948,
+   "t": "Buyucu vs golge videosu (22 sn, golgeli) teslim edildi, GPU bos."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797955688
+ "son_gorulme": 1797955948
 }
