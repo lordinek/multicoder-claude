@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797934518,
-   "t": "HyperMaster: golge ronin vs HyperMaster, 3 ornek kare teslim, onay bekliyor"
-  },
-  {
    "zaman": 1797935634,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797957506,
    "t": "KosuSim v9: dev petler, buyutme, hareketli manzara kaydedildi."
+  },
+  {
+   "zaman": 1797958761,
+   "t": "KosuSim v10: dev aurali canavarlar kaydedildi."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797957506
+ "son_gorulme": 1797958761
 }
