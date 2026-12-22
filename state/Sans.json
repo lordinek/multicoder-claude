@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797455962,
-   "t": "beyin update 3.13.0 to 3.28.1: paused on a local config conflict, waiting for owner decision"
-  },
-  {
    "zaman": 1797456271,
    "t": "beyin updated to 3.28.1, hooks ok"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797942081,
    "t": "Roblox v4 kaydedildi: cizgi pet/boss, gorev, hediye, altin pet."
+  },
+  {
+   "zaman": 1797942423,
+   "t": "Film bitti ve teslim edildi: 66 sn, tamamen koddan."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797942081
+ "son_gorulme": 1797942423
 }
