@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797456271,
-   "t": "beyin updated to 3.28.1, hooks ok"
-  },
-  {
    "zaman": 1797456779,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797942423,
    "t": "Film bitti ve teslim edildi: 66 sn, tamamen koddan."
+  },
+  {
+   "zaman": 1797942556,
+   "t": "El Buyusu modu v2 bitti (10 buyu, yikim ve el duzeltmesi)"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797942423
+ "son_gorulme": 1797942556
 }
