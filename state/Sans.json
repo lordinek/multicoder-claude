@@ -4,18 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797890196,
-   "t": "Nyra adli ozgun anime karakter Blender'da hazir."
-  },
-  {
-   "zaman": 1797923488,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797924235,
-   "t": "Noel muzikali 10 sn ornek hazir, geri bildirim bekliyor"
-  },
-  {
    "zaman": 1797924941,
    "t": "Odaya girdim."
   },
@@ -130,8 +118,12 @@
   {
    "zaman": 1797955417,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797955423,
+   "t": "exam prep sheet done"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797955417
+ "son_gorulme": 1797955423
 }
