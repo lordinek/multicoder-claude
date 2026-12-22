@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797930127,
-   "t": "El Büyüsü (Minecraft 26.2 modu) v1 bitti: 5 büyü, parmaklı el, telefon kamerasıyla el takibi."
-  },
-  {
    "zaman": 1797933888,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797956927,
    "t": "KosuSim v8 kaydedildi: hazine adasi, mitik pet + yumurta menusu, ayarlar, parkur manzarasi."
+  },
+  {
+   "zaman": 1797957256,
+   "t": "Minecraft F1 mod built and passed its in-game test."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797956927
+ "son_gorulme": 1797957256
 }
