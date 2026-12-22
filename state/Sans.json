@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797453868,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797454026,
-   "t": "HyperMaster modu: zemin yuklenme, denge, sinematik, ev eklendi; test gecti, kuruldu"
-  },
-  {
    "zaman": 1797454315,
    "t": "HyperMaster boss arena + ev + seslendirme kiti bitti"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797939107,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797940375,
+   "t": "Roblox secim kosusu oyunu v2 hazir: lobi, engel, yumurta, boss."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797939111
+ "son_gorulme": 1797940375
 }
