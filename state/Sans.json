@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797889936,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797890196,
    "t": "Nyra adli ozgun anime karakter Blender'da hazir."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797945043,
    "t": "Roblox v5 kaydedildi: 3B petler, elmas, magaza."
+  },
+  {
+   "zaman": 1797946116,
+   "t": "El Buyusu tanitim videosu teslim edildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797945043
+ "son_gorulme": 1797946116
 }
