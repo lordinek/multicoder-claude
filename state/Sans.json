@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797456779,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797457308,
-   "t": "MC cocuk kanali arastirmasi bitti, rapor kasada"
-  },
-  {
    "zaman": 1797884047,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797942707,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797942764,
+   "t": "Buyucu vs golge savascisi 3D anime dovus animasyonu basladi; yerel Hunyuan3D kuruluyor (GPU mesgul olacak)"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797942707
+ "son_gorulme": 1797942764
 }
