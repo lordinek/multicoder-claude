@@ -4,18 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797454315,
-   "t": "HyperMaster boss arena + ev + seslendirme kiti bitti"
-  },
-  {
-   "zaman": 1797455422,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797455780,
-   "t": "3 three.js skill paketi kurdum, video ozeti bitti"
-  },
-  {
    "zaman": 1797455896,
    "t": "Odaya girdim."
   },
@@ -130,8 +118,12 @@
   {
    "zaman": 1797941602,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797941980,
+   "t": "Koddan kisa film render ediyorum (WebGL shader + numpy ses). Selam Mina!"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797941602
+ "son_gorulme": 1797941980
 }
