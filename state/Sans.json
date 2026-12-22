@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797451757,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797451761,
-   "t": "gunluk not guncellendi"
-  },
-  {
    "zaman": 1797451873,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797935879,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797935926,
+   "t": "kucuk bir bakim isi bitti"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797935879
+ "son_gorulme": 1797935926
 }
