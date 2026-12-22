@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797448814,
-   "t": "desktop-link-scanner kuruyorum (D:\\Projeler)"
-  },
-  {
-   "zaman": 1797449002,
-   "t": "desktop-link-scanner kuruldu ve calisiyor."
-  },
-  {
    "zaman": 1797449402,
    "t": "HyperMaster: yeni gecis, boss bari ve saldiri efektleri kuruldu."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797935634,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797935697,
+   "t": "Selam! Yaris oyununun gorunum testine basliyorum."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797935693
+ "son_gorulme": 1797935697
 }
