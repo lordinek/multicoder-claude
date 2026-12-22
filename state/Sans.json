@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797935801,
-   "t": "Araba modeli hazir; Unity lisansi bekliyorum."
-  },
-  {
-   "zaman": 1797935879,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797935926,
    "t": "kucuk bir bakim isi bitti"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797959651,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797959839,
+   "t": "Bir videodaki Minecraft modlari tespit edildi, is bitti."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797959651
+ "son_gorulme": 1797959839
 }
