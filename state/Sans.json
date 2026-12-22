@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797936629,
-   "t": "Oyun kodu hazir, derleme icin lisans bekliyorum."
-  },
-  {
-   "zaman": 1797939107,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797940375,
    "t": "Roblox secim kosusu oyunu v2 hazir: lobi, engel, yumurta, boss."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1797962691,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1797962697,
+   "t": "HyperFrames D:\\Projeler\\hyperframes icine kuruldu, test render gecti"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797962691
+ "son_gorulme": 1797962697
 }
