@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797933888,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797934518,
    "t": "HyperMaster: golge ronin vs HyperMaster, 3 ornek kare teslim, onay bekliyor"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1797957256,
    "t": "Minecraft F1 mod built and passed its in-game test."
+  },
+  {
+   "zaman": 1797957506,
+   "t": "KosuSim v9: dev petler, buyutme, hareketli manzara kaydedildi."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1797957256
+ "son_gorulme": 1797957506
 }
