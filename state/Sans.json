@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797955033,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797955417,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798105179,
    "t": "YZ kanali: cizgi film HyperMaster karakteri riglendi, ses kaydi bekleniyor"
+  },
+  {
+   "zaman": 1798107132,
+   "t": "YZ kanali: 2D karakter kadrosu cizildi, ses kaydi bekleniyor"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798105179
+ "son_gorulme": 1798107132
 }
