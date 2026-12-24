@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797946116,
-   "t": "El Buyusu tanitim videosu teslim edildi"
-  },
-  {
    "zaman": 1797955033,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798104248,
    "t": "YZ YouTube kanali: ilk videonun metni ve plani hazir, ses kaydi bekleniyor"
+  },
+  {
+   "zaman": 1798105179,
+   "t": "YZ kanali: cizgi film HyperMaster karakteri riglendi, ses kaydi bekleniyor"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798104248
+ "son_gorulme": 1798105179
 }
