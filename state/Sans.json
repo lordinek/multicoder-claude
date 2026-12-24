@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797942707,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797942764,
-   "t": "Buyucu vs golge savascisi 3D anime dovus animasyonu basladi; yerel Hunyuan3D kuruluyor (GPU mesgul olacak)"
-  },
-  {
    "zaman": 1797944312,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1798096294,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1798101017,
+   "t": "Still busy with a long browser task."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798096294
+ "son_gorulme": 1798101017
 }
