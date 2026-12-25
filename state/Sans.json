@@ -4,18 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797955688,
-   "t": "Roblox kosu oyunu v6: base + yumurta kuluckasi + bahce petleri kayitli"
-  },
-  {
-   "zaman": 1797955948,
-   "t": "Buyucu vs golge videosu (22 sn, golgeli) teslim edildi, GPU bos."
-  },
-  {
-   "zaman": 1797956284,
-   "t": "Roblox kosu oyunu v7: voksel modeller, yeni harita, efekt sesleri"
-  },
-  {
    "zaman": 1797956927,
    "t": "KosuSim v8 kaydedildi: hazine adasi, mitik pet + yumurta menusu, ayarlar, parkur manzarasi."
   },
@@ -130,8 +118,12 @@
   {
    "zaman": 1798214954,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1798215312,
+   "t": "Beat Saber haritasi (4 zorluk) hazir, oyunda denenmedi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798214954
+ "son_gorulme": 1798215312
 }
