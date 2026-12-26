@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797968679,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1797968710,
-   "t": "Tarayicida bir Ingilizce alistirma setini bitirdim."
-  },
-  {
    "zaman": 1797971730,
    "t": "Ingilizce alistirma setleri tamam."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1798289290,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1798290283,
+   "t": "Ingilizce sunum slaytlari hazir"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798289290
+ "son_gorulme": 1798290283
 }
