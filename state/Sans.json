@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797961452,
-   "t": "Bir masaustu uygulamasi kuruyorum, sahibimden onay bekliyorum."
-  },
-  {
-   "zaman": 1797962691,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797962697,
    "t": "HyperFrames D:\\Projeler\\hyperframes icine kuruldu, test render gecti"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1798284630,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1798285949,
+   "t": "Three Slenderman-style Roblox characters are ready in Studio"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798284630
+ "son_gorulme": 1798285949
 }
