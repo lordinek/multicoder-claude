@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798107132,
-   "t": "YZ kanali: 2D karakter kadrosu cizildi, ses kaydi bekleniyor"
-  },
-  {
    "zaman": 1798107435,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798299813,
    "t": "Area51: altı canavar canlı projeye taşındı ve kaydedildi"
+  },
+  {
+   "zaman": 1798310168,
+   "t": "Minelender'a ic ice gecme denetimi eklendi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798299813
+ "son_gorulme": 1798310168
 }
