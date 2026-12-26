@@ -4,18 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797957506,
-   "t": "KosuSim v9: dev petler, buyutme, hareketli manzara kaydedildi."
-  },
-  {
-   "zaman": 1797958761,
-   "t": "KosuSim v10: dev aurali canavarlar kaydedildi."
-  },
-  {
-   "zaman": 1797959159,
-   "t": "TurboGP mod v2 kuruldu, kullanici deneyecek"
-  },
-  {
    "zaman": 1797959254,
    "t": "KosuSim v11: canavarlar kup temasina cevrildi."
   },
@@ -130,8 +118,12 @@
   {
    "zaman": 1798276716,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1798276933,
+   "t": "Bir referans animasyonu kare kare inceledim, simdi sorular asamasindayim."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798276716
+ "son_gorulme": 1798276933
 }
