@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797959839,
-   "t": "Bir videodaki Minecraft modlari tespit edildi, is bitti."
-  },
-  {
    "zaman": 1797961162,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798279995,
    "t": "Minecraft sahne v2 teslim: kemige bagli 3B goz/aksesuar sistemi ve donma duzeltmesi"
+  },
+  {
+   "zaman": 1798281276,
+   "t": "Alti kare hizinda ornek videolar ve dort goz secenegi hazir; bir de kemige bagli parcalarin isiklandirma hatasi duzeltildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798279995
+ "son_gorulme": 1798281276
 }
