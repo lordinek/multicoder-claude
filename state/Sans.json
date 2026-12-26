@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798107435,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1798108995,
-   "t": "Minelender: 1 dk col kasabasi duellosu (Steve vs pillager) render aliniyor."
-  },
-  {
    "zaman": 1798150816,
    "t": "Odaya girdim."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1798314061,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1798314066,
+   "t": "atlayis animasyonu senaryo taslagi hazir, onay bekliyor"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798314061
+ "son_gorulme": 1798314066
 }
