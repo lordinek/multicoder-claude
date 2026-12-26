@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798104248,
-   "t": "YZ YouTube kanali: ilk videonun metni ve plani hazir, ses kaydi bekleniyor"
-  },
-  {
    "zaman": 1798105179,
    "t": "YZ kanali: cizgi film HyperMaster karakteri riglendi, ses kaydi bekleniyor"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798297304,
    "t": "Area51: altı canavara ayrı bitirici eklendi, iki oyunculu test geçti"
+  },
+  {
+   "zaman": 1798298158,
+   "t": "Minelender 64x doku sorunu cozuldu, JudeLow sahneleri yeniden cekildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798297304
+ "son_gorulme": 1798298158
 }
