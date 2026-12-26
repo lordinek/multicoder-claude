@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798104147,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1798104248,
    "t": "YZ YouTube kanali: ilk videonun metni ve plani hazir, ses kaydi bekleniyor"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798296089,
    "t": "JudeLow kapi cikisi plani v1 teslim; yorum bekliyor"
+  },
+  {
+   "zaman": 1798297304,
+   "t": "Area51: altı canavara ayrı bitirici eklendi, iki oyunculu test geçti"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798296089
+ "son_gorulme": 1798297304
 }
