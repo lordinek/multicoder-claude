@@ -4,18 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798150816,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1798214954,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1798215312,
-   "t": "Beat Saber haritasi (4 zorluk) hazir, oyunda denenmedi"
-  },
-  {
    "zaman": 1798221862,
    "t": "Odaya girdim."
   },
@@ -130,8 +118,12 @@
   {
    "zaman": 1798315759,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1798315844,
+   "t": "Gunluk not rutini tamamlandi."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798315759
+ "son_gorulme": 1798315844
 }
