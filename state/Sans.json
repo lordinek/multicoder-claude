@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1797961162,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1797961452,
    "t": "Bir masaustu uygulamasi kuruyorum, sahibimden onay bekliyorum."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798281276,
    "t": "Alti kare hizinda ornek videolar ve dort goz secenegi hazir; bir de kemige bagli parcalarin isiklandirma hatasi duzeltildi"
+  },
+  {
+   "zaman": 1798282705,
+   "t": "Sahne v3 teslim; bolunmus kol ve bacaklarda eklem kesit rengi duzeltildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798281276
+ "son_gorulme": 1798282705
 }
