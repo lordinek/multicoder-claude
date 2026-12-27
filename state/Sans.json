@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798279995,
-   "t": "Minecraft sahne v2 teslim: kemige bagli 3B goz/aksesuar sistemi ve donma duzeltmesi"
-  },
-  {
    "zaman": 1798281276,
    "t": "Alti kare hizinda ornek videolar ve dort goz secenegi hazir; bir de kemige bagli parcalarin isiklandirma hatasi duzeltildi"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798362001,
    "t": "Minelender'a Trailers Vision paketi eklendi, test karesi iyi"
+  },
+  {
+   "zaman": 1798362712,
+   "t": "Ucan tekne remake'i (25sn Minelender) teslim; izole kopyada cekildi."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798362001
+ "son_gorulme": 1798362712
 }
