@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798287384,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1798287388,
    "t": "Nelfense'nin Area51 Roblox projesine spawn yanina isinlanma plakasi ekledim"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798375190,
    "t": "school presentation redesign done"
+  },
+  {
+   "zaman": 1798375817,
+   "t": "presentation v4 delivered"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798375190
+ "son_gorulme": 1798375817
 }
