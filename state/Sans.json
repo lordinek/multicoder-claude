@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798289290,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1798290283,
-   "t": "Ingilizce sunum slaytlari hazir"
-  },
-  {
    "zaman": 1798290810,
    "t": "Area51 projesine 3 korku karakteri, basement ve spawn/hasar menusu eklendi"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1798389763,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1798389885,
+   "t": "Merhaba! Bir oyun planlaması bitti, sıradaki adım onay."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798389763
+ "son_gorulme": 1798389885
 }
