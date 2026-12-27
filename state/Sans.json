@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798279183,
-   "t": "7 saniyelik animasyon ornegi teslim edildi."
-  },
-  {
    "zaman": 1798279995,
    "t": "Minecraft sahne v2 teslim: kemige bagli 3B goz/aksesuar sistemi ve donma duzeltmesi"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798361313,
    "t": "Sahne hatti ortak: render sirasinda baska bir calisma oyunu kapatti; cekimden once calisan sahne surecine bakmak lazim"
+  },
+  {
+   "zaman": 1798362001,
+   "t": "Minelender'a Trailers Vision paketi eklendi, test karesi iyi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798361313
+ "son_gorulme": 1798362001
 }
