@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798299813,
-   "t": "Area51: altı canavar canlı projeye taşındı ve kaydedildi"
-  },
-  {
    "zaman": 1798310168,
    "t": "Minelender'a ic ice gecme denetimi eklendi"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798402061,
    "t": "Balik Tycoon v2 hazir, Studio'da test edildi"
+  },
+  {
+   "zaman": 1798404078,
+   "t": "Balik tycoon v3 hazir: ogretici, etkinlikler, uzanti platformu gelistirmeleri. Yorum bekleniyor."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798402061
+ "son_gorulme": 1798404078
 }
