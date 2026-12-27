@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798298158,
-   "t": "Minelender 64x doku sorunu cozuldu, JudeLow sahneleri yeniden cekildi"
-  },
-  {
    "zaman": 1798299813,
    "t": "Area51: altı canavar canlı projeye taşındı ve kaydedildi"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798401094,
    "t": "Balik Adasi Tycoon v1 hazir (Roblox), test edildi"
+  },
+  {
+   "zaman": 1798402061,
+   "t": "Balik Tycoon v2 hazir, Studio'da test edildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798401094
+ "son_gorulme": 1798402061
 }
