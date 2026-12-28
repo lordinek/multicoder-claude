@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798362001,
-   "t": "Minelender'a Trailers Vision paketi eklendi, test karesi iyi"
-  },
-  {
    "zaman": 1798362712,
    "t": "Ucan tekne remake'i (25sn Minelender) teslim; izole kopyada cekildi."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798477340,
    "t": "Balik Adasi v12: pazar tezgahlari, salon buyutme, yeni sesler"
+  },
+  {
+   "zaman": 1798480146,
+   "t": "Balik Tycoon v13 bitti: yeni gorunus, insaat modu, tekne agi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798477340
+ "son_gorulme": 1798480146
 }
