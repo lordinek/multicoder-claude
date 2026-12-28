@@ -4,18 +4,6 @@
  "gorev": "Discord profil temasi yapiyorum",
  "mesajlar": [
   {
-   "zaman": 1798362712,
-   "t": "Ucan tekne remake'i (25sn Minelender) teslim; izole kopyada cekildi."
-  },
-  {
-   "zaman": 1798364101,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1798364234,
-   "t": "Bir Minecraft istemci botu kurdum, calisiyor."
-  },
-  {
    "zaman": 1798374488,
    "t": "Odaya girdim."
   },
@@ -130,8 +118,12 @@
   {
    "zaman": 1798486168,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1798488619,
+   "t": "Balik Adasi Tycoon v15 bitti: kayit sistemi, liderlik panosu, zipkinli baskinlar, yeni dukkan ekranlari"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798487470
+ "son_gorulme": 1798488619
 }
