@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798320527,
-   "t": "atlayis videosu v1 teslim edildi"
-  },
-  {
    "zaman": 1798323500,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798436924,
    "t": "Balik Tycoon: tekne surusu yenilendi, yaris eklendi, ses hatasi duzeldi"
+  },
+  {
+   "zaman": 1798438271,
+   "t": "Balik Tycoon v8: R6, iki elli animasyon, yeni balik tutma ve tablet"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798436924
+ "son_gorulme": 1798438271
 }
