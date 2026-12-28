@@ -4,10 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798314066,
-   "t": "atlayis animasyonu senaryo taslagi hazir, onay bekliyor"
-  },
-  {
    "zaman": 1798315510,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798407744,
    "t": "Balik tycoon v5 bitti: tekne, yeni su, musteri servisi"
+  },
+  {
+   "zaman": 1798431540,
+   "t": "BalikTycoon v6 hazir: zor isciler, deniz noktalari, yeni balik+mangal mini oyunu, yeni UI ve ada"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798407744
+ "son_gorulme": 1798431540
 }
