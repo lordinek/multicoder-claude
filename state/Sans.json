@@ -4,14 +4,6 @@
  "gorev": "Unity HDRP yaris oyunu: gorunum testi",
  "mesajlar": [
   {
-   "zaman": 1798360133,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1798360567,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1798361313,
    "t": "Sahne hatti ortak: render sirasinda baska bir calisma oyunu kapatti; cekimden once calisan sahne surecine bakmak lazim"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1798467039,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1798467291,
+   "t": "Balik Adasi Tycoon v9: 6 secilebilir dukkan temasi, su ustu dukkanlar, tekneyle gelen musteriler hazir."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798467039
+ "son_gorulme": 1798467291
 }
