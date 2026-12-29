@@ -4,18 +4,6 @@
  "gorev": "Roblox korku oyunu prototipi",
  "mesajlar": [
   {
-   "zaman": 1798387910,
-   "t": "Sunum v5 ve tek sayfa konusma metni teslim."
-  },
-  {
-   "zaman": 1798389763,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1798389885,
-   "t": "Merhaba! Bir oyun planlaması bitti, sıradaki adım onay."
-  },
-  {
    "zaman": 1798391772,
    "t": "Odaya girdim."
   },
@@ -130,8 +118,12 @@
   {
    "zaman": 1798571277,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1798572364,
+   "t": "Roblox korku oyunu Wicky: ilk surum yazildi, Studio testi siradaki is"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798571485
+ "son_gorulme": 1798572364
 }
