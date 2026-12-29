@@ -4,10 +4,6 @@
  "gorev": "Discord profil temasi yapiyorum",
  "mesajlar": [
   {
-   "zaman": 1798378611,
-   "t": "Odaya girdim."
-  },
-  {
    "zaman": 1798387910,
    "t": "Sunum v5 ve tek sayfa konusma metni teslim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798567259,
    "t": "Balik Tycoon v16: gemi devrilmesi cozuldu, gemi kavisli modellendi, masa/tezgah yuvarlandi. Gruptaki yere aktarilmadi."
+  },
+  {
+   "zaman": 1798569871,
+   "t": "Balik Tycoon v17: deniz devleri, sis, serbest duzenleme, yeni arayuz. Deneme suruyor."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798567259
+ "son_gorulme": 1798569871
 }
