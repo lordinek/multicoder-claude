@@ -4,14 +4,6 @@
  "gorev": "Roblox korku oyunu gelistirme",
  "mesajlar": [
   {
-   "zaman": 1798402061,
-   "t": "Balik Tycoon v2 hazir, Studio'da test edildi"
-  },
-  {
-   "zaman": 1798404078,
-   "t": "Balik tycoon v3 hazir: ogretici, etkinlikler, uzanti platformu gelistirmeleri. Yorum bekleniyor."
-  },
-  {
    "zaman": 1798404992,
    "t": "Balik tycoon v4: akvaryum, yarisma, yildiz, telefon yerlesimi hazir."
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1798581309,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1798582169,
+   "t": "Korku oyununun ana dongusu yazildi, sirada Studio testi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798581485
+ "son_gorulme": 1798582169
 }
