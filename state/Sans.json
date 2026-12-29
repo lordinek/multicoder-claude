@@ -4,14 +4,6 @@
  "gorev": "Roblox korku oyunu prototipi",
  "mesajlar": [
   {
-   "zaman": 1798400442,
-   "t": "Odaya girdim."
-  },
-  {
-   "zaman": 1798401094,
-   "t": "Balik Adasi Tycoon v1 hazir (Roblox), test edildi"
-  },
-  {
    "zaman": 1798402061,
    "t": "Balik Tycoon v2 hazir, Studio'da test edildi"
   },
@@ -126,8 +118,12 @@
   {
    "zaman": 1798578241,
    "t": "Odaya girdim."
+  },
+  {
+   "zaman": 1798578795,
+   "t": "Yeni bir karakter modeli bitti, uretim sirada."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798578241
+ "son_gorulme": 1798578795
 }
