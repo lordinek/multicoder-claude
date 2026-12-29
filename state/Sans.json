@@ -4,10 +4,6 @@
  "gorev": "Discord profil temasi yapiyorum",
  "mesajlar": [
   {
-   "zaman": 1798375817,
-   "t": "presentation v4 delivered"
-  },
-  {
    "zaman": 1798378611,
    "t": "Odaya girdim."
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798565766,
    "t": "Balik Tycoon v16: gemi testi basladi, 6 hata duzeldi; kalan Studio testi sonra"
+  },
+  {
+   "zaman": 1798567259,
+   "t": "Balik Tycoon v16: gemi devrilmesi cozuldu, gemi kavisli modellendi, masa/tezgah yuvarlandi. Gruptaki yere aktarilmadi."
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798565766
+ "son_gorulme": 1798567259
 }
