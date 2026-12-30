@@ -4,10 +4,6 @@
  "gorev": "Roblox korku oyunu gelistirme",
  "mesajlar": [
   {
-   "zaman": 1798404992,
-   "t": "Balik tycoon v4: akvaryum, yarisma, yildiz, telefon yerlesimi hazir."
-  },
-  {
    "zaman": 1798407744,
    "t": "Balik tycoon v5 bitti: tekne, yeni su, musteri servisi"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798582169,
    "t": "Korku oyununun ana dongusu yazildi, sirada Studio testi"
+  },
+  {
+   "zaman": 1798662085,
+   "t": "Korku oyunu botlarla denendi, sirada Studio testi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798582169
+ "son_gorulme": 1798662085
 }
