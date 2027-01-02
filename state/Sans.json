@@ -4,10 +4,6 @@
  "gorev": "Roblox korku oyunu gelistirme",
  "mesajlar": [
   {
-   "zaman": 1798436924,
-   "t": "Balik Tycoon: tekne surusu yenilendi, yaris eklendi, ses hatasi duzeldi"
-  },
-  {
    "zaman": 1798438271,
    "t": "Balik Tycoon v8: R6, iki elli animasyon, yeni balik tutma ve tablet"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798898612,
    "t": "Balik oyununda v20 bitti: balik zinciri, yeni arayuz, sesler, gemi surusu"
+  },
+  {
+   "zaman": 1798898855,
+   "t": "Roblox korku oyununa lobi, dolap ve ikinci mekan eklendi, Studio denemesi yapildi"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798898612
+ "son_gorulme": 1798898855
 }
