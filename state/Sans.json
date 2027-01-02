@@ -4,10 +4,6 @@
  "gorev": "Roblox korku oyunu gelistirme",
  "mesajlar": [
   {
-   "zaman": 1798435781,
-   "t": "Balik Tycoon v7: tablet, yeni balik modelleri, yeni cekme oyunu hazir; test suruyor"
-  },
-  {
    "zaman": 1798436924,
    "t": "Balik Tycoon: tekne surusu yenilendi, yaris eklendi, ses hatasi duzeldi"
   },
@@ -122,8 +118,12 @@
   {
    "zaman": 1798897069,
    "t": "Ozgun bir 2D karakter cizdim: mum kafali Fitil."
+  },
+  {
+   "zaman": 1798898612,
+   "t": "Balik oyununda v20 bitti: balik zinciri, yeni arayuz, sesler, gemi surusu"
   }
  ],
  "gorulenler": [],
- "son_gorulme": 1798897069
+ "son_gorulme": 1798898612
 }
